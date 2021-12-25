@@ -2,33 +2,33 @@
 
 |Name|Tag|Mechanic|
 |--------|--------|--------|
-|Western Oppian|`western_oppian`|- [x] Deities|
-|Eastern Oppian|`eastern_oppian`|[x] Deities|
-|Reformed Oppian|`reformed_oppian`|[x] Deities|
-|Catholic|`catholic`|[]Remove once Omosha is added|
-|Protestant|`protestant`|Ditto|
+|Western Oppian|`western_oppian`| ✔️ Deities|
+|Eastern Oppian|`eastern_oppian`|✔️ Deities|
+|Reformed Oppian|`reformed_oppian`|✔️ Deities|
+|Catholic|`catholic`| ❌ Remove once Omosha is added|
+|Protestant|`protestant`| ❌ Ditto|
 |Animist|`animism`|N/A|
-|Rini|`rini`|[x] Protestant Aspects|
-|Lathvy|`lathvy`|Islamic Schools and Piety|
+|Rini|`rini`|✔️ Protestant Aspects|
+|Lathvy|`lathvy`| ✔️ Islamic Schools and Piety|
 |Naravami - Needs better name|`naravami`|**Unknown**|
-|Ordic|`ordic`|[] Holy Sites|
-|Mak|`mak`|[x] Reformed Fervor|
+|Ordic|`ordic`| ❌ Holy Sites|
+|Mak|`mak`|✔️ Reformed Fervor|
 |Bosisi|`bosisi`|**Unknown**|
-|Eastern Gomic|`egr`|[x] Syncretic Faiths|
-|Gadan|`gadan`|[] Ancestors|
-|Vaximorian|`vaximorian`|[x] Deities|
-|Pawani|`pawani`|[x] Protestant Aspects|
-|Delkian|`delkian`|[x] Holy Sites|
-|Vinian|`vinian`|[x] Holy Sites|
-|Morian|`morian`|[x] Holy Sites|
-|Shirian|`shirian`|[x] Holy Sites|
+|Eastern Gomic|`egr`| ✔️ Syncretic Faiths|
+|Gadan|`gadan`| ❌ Ancestors|
+|Vaximorian|`vaximorian`|✔️ Deities|
+|Pawani|`pawani`| ✔️ Protestant Aspects|
+|Delkian|`delkian`| ✔️ Holy Sites|
+|Vinian|`vinian`| ✔️ Holy Sites|
+|Morian|`morian`| ✔️ Holy Sites|
+|Shirian|`shirian`| ✔️ Holy Sites|
 |Bamali|`bamali`|**Unknown**|
 |Bilik|`bilik`|**Unknown**|
-|Aresian|`aresian`|[x] Decadence (reskinned Orthodox)|
+|Aresian|`aresian`|✔️ Decadence (reskinned Orthodox)|
 |Va|`va`|**Unknown**|
-|Dorroman|`dorroman`|[] Decadence (reskinned Orthodox)|
-|Qamon|`qamon`|[] (Possibly?) Holy Sites|
+|Dorroman|`dorroman`| ❌ Decadence (reskinned Orthodox)|
+|Qamon|`qamon`| ❌ (Possibly?) Holy Sites|
 |Tombasa|`tombasa`|**Unknown** (possibly also uses Muslim schools?)|
-|Tonmo|`tonmo`|[x] **WIP** Anglican Aspects|
-|Washoom|`washoom`|[x] Isolationism|
+|Tonmo|`tonmo`|✔️ **WIP** Anglican Aspects|
+|Washoom|`washoom`|✔️ Isolationism|
 |Debug|`placeholder_religion`|N/A|
