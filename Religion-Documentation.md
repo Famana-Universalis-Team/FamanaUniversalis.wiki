@@ -2,7 +2,7 @@
 
 |Name|Tag|Mechanic|
 |--------|--------|--------|
-|Western Oppian|`western_oppian`|[x] Deities|
+|Western Oppian|`western_oppian`|- [x] Deities|
 |Eastern Oppian|`eastern_oppian`|[x] Deities|
 |Reformed Oppian|`reformed_oppian`|[x] Deities|
 |Catholic|`catholic`|[]Remove once Omosha is added|
