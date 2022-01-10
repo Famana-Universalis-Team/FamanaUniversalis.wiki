@@ -10,7 +10,7 @@
 |Animist|`animism`|N/A|
 |Rini|`rini`|✔️ Protestant Aspects|
 |Lathvy|`lathvy`| ✔️ Islamic Schools and Piety|
-|Naravami - Needs better name|`naravami`|**Unknown**|
+|Torviya|`naravami`|**Unknown**|
 |Ordic|`ordic`| ❌ Holy Sites|
 |Mak|`mak`|✔️ Reformed Fervor|
 |Bosisi|`bosisi`|**Unknown**|
