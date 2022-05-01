@@ -11,7 +11,7 @@
 |Rini|`rini`|✔️ Protestant Aspects|
 |Lathvy|`lathvy`| ✔️ Islamic Schools and Piety|
 |Torviya|`naravami`|**Unknown**|
-|Ordic|`ordic`| ❌ Holy Sites|
+|Ordic|`ordic`| ✔️ Holy Sites|
 |Mak|`mak`|✔️ Reformed Fervor|
 |Bosisi|`bosisi`|**Unknown**|
 |Eastern Gomic|`egr`| ✔️ Syncretic Faiths|
@@ -26,9 +26,9 @@
 |Bilik|`bilik`|**Unknown**|
 |Aresian|`aresian`|✔️ Decadence (reskinned Orthodox)|
 |Va|`va`|**Unknown**|
-|Dorroman|`dorroman`| ❌ Decadence (reskinned Orthodox)|
+|Dorroman|`dorroman`| ✔️ Decadence (reskinned Orthodox)|
 |Qamon|`qamon`| ❌ (Possibly?) Holy Sites|
 |Tombasa|`tombasa`|**Unknown** (possibly also uses Muslim schools?)|
-|Tonmo|`tonmo`|✔️ **WIP** Anglican Aspects|
+|Tonmo|`tonmo`|✔️ Anglican Aspects|
 |Washoom|`washoom`|✔️ Isolationism|
 |Debug|`placeholder_religion`|N/A|
