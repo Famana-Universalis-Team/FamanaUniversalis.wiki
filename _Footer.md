@@ -1,5 +1,6 @@
 |Name|Description|First Completed|
 |--------|--------|--------|
+|1.2|
 |**From the Ashes**|_As Morsum, restore Moria and convert all of Ga Xal to Morian._||
 |**Servant of Delk**|_As Delkia, own 50 forts while having no loans._||
 |**Diaspora**|_As Yatia-Blasta, own 20 provinces of Blastan culture by 350._||
