@@ -8,3 +8,4 @@
 |**Bad Boy**|_Have 100 allegiance to Loys as Moxon._||
 |**I Go Yes, Forever**|_As Bava, own all of Maky._||
 |**Get Rial**|_As Geter, own the province of Rial._||
+|**Tee Spilled**|_As Delkia, occupy the Bamal area and bring it to 100% devastation._||
