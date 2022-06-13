@@ -12,20 +12,20 @@
 |**Get Rial**|_As Geter, own the province of Rial._||
 |**Tee Spilled**|_As Delkia, occupy the Bamal area and bring it to 100% devastation._||
 |**Sweet Revenge**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Holk Smash**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Malding**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**1984**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Back With a Vengeance**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Blood Red Moon**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Z'nestal**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Nobody Lives Forever**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Never Trust an Oppian**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Majestaz' Dream**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Holk Smash**|_As Holk, use artillery barrage 10 times._||
+|**Malding**|_As a nation of Maldik culture, have 100% revanchism._||
+|**1984**|_As Ora Malda, own all Naravami provinces and control New Pexamol._||
+|**Back With a Vengeance**|_As Yatia-Blasta, form Hovakidra._||
+|**Blood Red Moon**|_As Tyarda, unite Emastalia and culture convert all colonized Kachik provinces._||
+|**Z'nestal**|_As Z’ne, own or have a subject own all of Estal._||
+|**Nobody Lives Forever**|_As Fashros, convert the entirety of Jasua and Ga Xal to Tonmo._||
+|**Never Trust an Oppian**|_As the Crown Kingdom, form Oppia and own the Oppian, Xalnish, Hoxoi, Jasuan, Laglan and Pextoglaxian regions as core provinces._||
+|**Majestaz' Dream**|_As New Pexamol, own the regions of Oppia, Ga Xal and Pextoglazia._||
 |**The True Lathvyite**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Yabonian Spies**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Third Time's the Charm**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Yabonian Spies**|_As Yabonia, have spy network of size 100 in at least 6 countries._||
+|**Third Time's the Charm**|_As Sixan, form Ga Xal and own all of Ga Xal as core provinces._||
 |**Crusader**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Never Trust a Jasuan**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Warrior Spirit**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Mother Anarchy Loves her Sons**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Mission Impozumol**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Never Trust a Jasuan**|_As Kinvirel, stay Eastern Gomic, form Jasua and own Xon, Quanex and Pomlen._||
+|**Warrior Spirit**|_Form Oppia as Fona._||
+|**Mother Anarchy Loves her Sons**|_Have 1000 development as a Makyan anarchic nation without reforming your nation._||
+|**Mission Impozumol**|_As Nozumol, survive until 250._||
