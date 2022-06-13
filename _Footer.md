@@ -5,3 +5,4 @@
 |**Diaspora**|_As Yatia-Blasta, own 20 provinces of Blastan culture by 350._||
 |**Relentless Push West**|_As Fashros, own all of Ga Xal before 300._||
 |**For the Clouds**|_Complete the Fashran mission tree._||
+|**Bad Boy**|_Have 100 allegiance to Loys as Moxon._||
