@@ -16,7 +16,7 @@
 |**Malding**|_As a nation of Maldik culture, have 100% revanchism._||
 |**1984**|_As Ora Malda, own all Naravami provinces and control New Pexamol._||
 |**Back With a Vengeance**|_As Yatia-Blasta, form Hovakidra._||
-|**Blood Red Moon**|_As Tyarda, unite Emastalia and culture convert all colonized Kachik provinces._||
+|**Blood Red Moon**|_As Tyarda, unite Emastalia and expel the Kachiks from Stroktur._||
 |**Z'nestal**|_As Z’ne, own or have a subject own all of Estal._||
 |**Nobody Lives Forever**|_As Fashros, convert the entirety of Jasua and Ga Xal to Tonmo._||
 |**Never Trust an Oppian**|_As the Crown Kingdom, form Oppia and own Oppia, Ga Xal, the Hoxoi Coast, Jasua, Laglon and Pextoglaxia as core provinces._||
