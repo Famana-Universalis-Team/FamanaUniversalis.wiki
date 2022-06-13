@@ -19,7 +19,7 @@
 |**Blood Red Moon**|_As Tyarda, unite Emastalia and expel the Kachiks from Stroktur._||
 |**Z'nestal**|_As Z’ne, own or have a subject own all of Estal._||
 |**Nobody Lives Forever**|_As Fashros, convert the entire Jasuan region to Tonmo._||
-|**Never Trust an Oppian**|_As the Crown Kingdom, form Oppia and own Oppia, Ga Xal, the Hoxoi Coast, Jasua, Laglon and Pextoglaxia as core provinces._||
+|**Never Trust an Oppian**|_As the Crown Kingdom, form Oppia and restore the empire._||
 |**Majestaz' Dream**|_As New Pexamol, conquer Oppia, Ga Xal and Pextoglazia._||
 |**The True Lathvyite**|_As Ordica, own Pomlen and have Pextoglazia not exist by 220._||
 |**Yabonian Spies**|_As Yabonia, have spy network of size 100 in at least 6 countries._||
