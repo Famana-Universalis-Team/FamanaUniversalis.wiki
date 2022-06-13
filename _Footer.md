@@ -24,7 +24,7 @@
 |**The True Lathvyite**|_As Ordica, own Pomlen and have Pextoglazia not exist by 220._||
 |**Yabonian Spies**|_As Yabonia, have spy network of size 100 in at least 6 countries._||
 |**Third Time's the Charm**|_As Sixan, form Ga Xal and own all of Ga Xal as core provinces._||
-|**Crusader**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Crusader**|_As Yabonia, own Anmoea and have Fashros not exist without converting to Tonmo._||
 |**Never Trust a Jasuan**|_As Kinvirel, stay Eastern Gomic, form Jasua and own Xon, Quanex and Pomlen._||
 |**Warrior Spirit**|_Form Oppia as Fona._||
 |**Mother Anarchy Loves her Sons**|_Have 1000 development as a Makyan anarchic nation without reforming your nation._||
