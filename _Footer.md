@@ -12,3 +12,20 @@
 |**Get Rial**|_As Geter, own the province of Rial._||
 |**Tee Spilled**|_As Delkia, occupy the Bamal area and bring it to 100% devastation._||
 |**Sweet Revenge**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Holk Smash**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Malding**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**1984**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Back With a Vengeance**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Blood Red Moon**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Z'nestal**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Nobody Lives Forever**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Never Trust an Oppian**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Majestaz' Dream**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**The True Lathvyite**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Yabonian Spies**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Third Time's the Charm**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Crusader**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Never Trust a Jasuan**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Warrior Spirit**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Mother Anarchy Loves her Sons**|_As Nakoa, unite Aresia and conquer all of Jasua._||
+|**Mission Impozumol**|_As Nakoa, unite Aresia and conquer all of Jasua._||
