@@ -21,7 +21,7 @@
 |**Nobody Lives Forever**|_As Fashros, convert the entirety of Jasua and Ga Xal to Tonmo._||
 |**Never Trust an Oppian**|_As the Crown Kingdom, form Oppia and own Oppia, Ga Xal, the Hoxoi Coast, Jasua, Laglon and Pextoglaxia as core provinces._||
 |**Majestaz' Dream**|_As New Pexamol, conquer Oppia, Ga Xal and Pextoglazia._||
-|**The True Lathvyite**|_As Ordica, own Pomlen and have Pextoglazia not exist by 218._||
+|**The True Lathvyite**|_As Ordica, own Pomlen and have Pextoglazia not exist by 220._||
 |**Yabonian Spies**|_As Yabonia, have spy network of size 100 in at least 6 countries._||
 |**Third Time's the Charm**|_As Sixan, form Ga Xal and own all of Ga Xal as core provinces._||
 |**Crusader**|_As Nakoa, unite Aresia and conquer all of Jasua._||
