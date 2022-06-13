@@ -12,7 +12,7 @@
 |**Get Rial**|_As Geter, own the province of Rial._||
 |**Tee Spilled**|_As Delkia, occupy the Bamal area and bring it to 100% devastation._||
 |**Sweet Revenge**|_As Nakoa, unite Aresia and conquer all of Jasua._||
-|**Holk Smash**|_As Holk, deploy 100000 artillery._||
+|**Holk Smash**|_As Holk, deploy 100,000 artillery._||
 |**Malding**|_As a nation of Maldik culture, have 100% revanchism._||
 |**1984**|_As Ora Malda, own all Naravami provinces and control New Pexamol._||
 |**Back With a Vengeance**|_As Yatia-Blasta, form Hovakidra._||
