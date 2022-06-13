@@ -7,3 +7,4 @@
 |**For the Clouds**|_Complete the Fashran mission tree._||
 |**Bad Boy**|_Have 100 allegiance to Loys as Moxon._||
 |**I Go Yes, Forever**|_As Bava, own all of Maky._||
+|**Get Rial**|_As Geter, own Rial._||
