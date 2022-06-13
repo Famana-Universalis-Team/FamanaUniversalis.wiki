@@ -1,5 +1,5 @@
-|Name|Description|First Completed|
-|--------|--------|--------|
+|Name|Description|Difficulty|First Completed|
+|--------|--------|--------|--------|
 |1.2|
 |**From the Ashes**|_As Morsum, restore Moria and convert all of Ga Xal to Morian._||
 |**Servant of Delk**|_As Delkia, own 50 forts while having no loans._||
