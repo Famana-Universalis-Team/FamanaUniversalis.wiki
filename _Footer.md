@@ -29,3 +29,4 @@
 |**Warrior Spirit**|_Form Oppia as Fona._||
 |**Mother Anarchy Loves her Sons**|_Have 1000 development as a Makyan anarchic nation without reforming your nation._||
 |**Mission Impozumol**|_As Nozumol, survive until 250._||
+|**Et tu, Karse?**|_Starting as Karsii, reform into a horde and raze Makykay._||
