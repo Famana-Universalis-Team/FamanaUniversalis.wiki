@@ -28,5 +28,5 @@
 |**Never Trust a Jasuan**|_As Kinvirel, stay Eastern Gomic, form Jasua and own Xon, Quanex and Pomlen._|||
 |**Warrior Spirit**|_Form Oppia as Fona._|||
 |**Mother Anarchy Loves her Sons**|_Have 1000 development as a Makyan anarchic nation without reforming your nation._|||
-|**Mission Impozumol**|_As Nozumol, survive until 250._|||
+|**Mission Impozumol**|_As Nozumol, survive until 250._|Insane||
 |**Et tu, Karse?**|_Starting as Karsii, reform into a horde and raze Makykay._|||
