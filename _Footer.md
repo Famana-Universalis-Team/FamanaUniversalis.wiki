@@ -23,7 +23,7 @@
 |**Majestaz' Dream**|_As New Pexamol, conquer Oppia, Laglon, Ga Xal and Pextoglazia._|Insane||
 |**The True Lathvyite**|_As Ordica, own Pomlen and have Pextoglazia not exist by 220._|Hard||
 |**Yabonian Spies**|_As Yabonia, have spy network of size 100 in at least 6 neighboring countries._|Medium||
-|**Third Time's the Charm**|_As Sixan, form Ga Xal and own all of Ga Xal as core provinces._|Hard|2022-06-017, Adartho|
+|**Third Time's the Charm**|_As Sixan, form Ga Xal and own all of Ga Xal as core provinces._|Hard|2022-06-17, Adartho|
 |**Crusader**|_Starting as Yabonia, have Fashros not exist and own Anmoea as a core province without converting to Tonmo._|Hard||
 |**Never Trust a Jasuan**|_As Kinvirel, stay Eastern Gomic, form Jasua and own Xon, Quanex and Pomlen._|Hard||
 |**Warrior Spirit**|_Form Oppia as Fona._|Hard||
