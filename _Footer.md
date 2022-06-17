@@ -30,3 +30,4 @@
 |**Mother Anarchy Loves her Sons**|_Have 1000 development as a Makyan anarchic nation without reforming your nation._|Insane||
 |**Mission Impozumol**|_As Nozumol, survive until 250._|Impossible||
 |**Et tu, Karse?**|_Starting as Karsii, reform into a horde and raze Makykay._|Hard||
+|**Jexus Christo**|_As Jexus, own Charist as a core province and finish religious ideas._|Medium||
