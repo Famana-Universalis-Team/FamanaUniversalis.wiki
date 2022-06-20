@@ -32,4 +32,3 @@
 |**Et tu, Karse?**|_Starting as Karsii, reform into a horde and raze Makykay._|Hard||
 |**Jexus Christo**|_As Jexus, own Charist as a core province and finish religious ideas._|Medium||
 |**The Elwaiting Game**|_As Elwait, survive until year 400 while having 10 provinces or less, without changing your religion or culture._|Medium||
-|**The Dragon Empire**|_As Elwait, stay Pawani and become an empire.|Medium||
