@@ -2,7 +2,7 @@
 |--------|--------|--------|--------|
 |1.2|
 |**From the Ashes**|_As Morsum, restore Moria and convert all of Ga Xal to Morian._|Hard||
-|**Servant of Delk**|_As Delkia, own 50 forts while having no loans._|Hard||
+|**Servant of Delk**|_As Delkia, own 50 forts while having no loans._|Hard|2022-06-22, KCM|
 |**Diaspora**|_As Yatia-Blasta, own 20 provinces of Blastan culture by 350._|Insane||
 |1.3|
 |**Relentless Push West**|_As Fashros, own all of Ga Xal before 300._|Hard||
@@ -10,7 +10,7 @@
 |**Bad Boy**|_Have 100 allegiance to Loys as Moxon._|Medium||
 |**I Go Yes, Forever**|_As Bava, own all of Maky._|Medium||
 |**Get Rial**|_As Geter, own the province of Rial._|Hard||
-|**Tee Spilled**|_As Delkia, occupy the Bamal area and bring it to 100% devastation._|Hard||
+|**Tee Spilled**|_As Delkia, occupy the Bamal area and bring it to 100% devastation._|Hard|2022-06-22, KCM|
 |**Sweet Revenge**|_As Nakoa, unite Aresia and conquer all of Jasua._|Medium||
 |**Holk Smash**|_As Holk, deploy 100,000 artillery._|Hard||
 |**Malding**|_As a nation of Maldik culture, have 100% revanchism._|Hard||
