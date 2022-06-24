@@ -18,7 +18,7 @@
 |**Back With a Vengeance**|_As Yatia-Blasta, form Hovakidra._|Insane||
 |**Blood Red Moon**|_As Tyarda, unite Emastalia and expel the Kachiks from Stroktur._|Medium||
 |**Z'nestal**|_As Z’ne, own or have a subject own all of Estal._|Insane||
-|**Nobody Lives Forever**|_As Fashros, convert the entire Jasuan region to Tonmo._|Easy||
+|**Nobody Lives Forever**|_As Fashros, convert the entire Jasuan region to Tonmo._|Easy|2022-06-24, davicraftlondon|
 |**Never Trust an Oppian**|_As the Crown Kingdom, form Oppia and restore the empire._|Hard||
 |**Majestaz' Dream**|_As New Pexamol, conquer Oppia, Laglon, Ga Xal and Pextoglazia._|Insane||
 |**The True Lathvyite**|_As Ordica, own Pomlen and have Pextoglazia not exist by 220._|Hard||
