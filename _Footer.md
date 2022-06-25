@@ -5,7 +5,7 @@
 |**Servant of Delk**|_As Delkia, own 50 forts while having no loans._|Hard|2022-06-22, KCM|
 |**Diaspora**|_As Yatia-Blasta, own 20 provinces of Blastan culture by 350._|Insane||
 |1.3|
-|**Relentless Push West**|_As Fashros, own all of Ga Xal before 300._|Hard||
+|**Relentless Push West**|_As Fashros, own all of Ga Xal before 300._|Hard|2022-06-25, filip|
 |**For the Clouds**|_Complete the Fashran mission tree._|Hard||
 |**Bad Boy**|_Have 100 allegiance to Loys as Moxon._|Medium||
 |**I Go Yes, Forever**|_As Bava, own all of Maky._|Medium||
