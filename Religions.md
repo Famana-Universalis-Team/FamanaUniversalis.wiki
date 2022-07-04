@@ -7,7 +7,7 @@
 
 # Oppian
 
-# Deities
+### Deities
 
 All Oppian nations share the same set of Deities.
 
