@@ -19,3 +19,26 @@
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578991682322432/woppian.png)
 > _A new religion, seeing the reformation of core principles of the Oppian religion, including the abolishing of Sifa. It is regarded as dangerous, playing with the fire that is introducing new gods, as well as assimilating other religions._
 
+# Pagan
+
+### Animist
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578939610046586/animist.png)
+> _Animism is the belief that the world is habited by a number of supernatural spiritual beings without any separation of the mundane and spiritual worlds. Spirits may inhabit anything from mountains to lightening depending on the location of the worshippers.\nIn the game Animist religion is as a label for a wide range of beliefs from Hasmal to Saka or Central Estal._
+
+# Lathvy
+
+### Lathvy
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578975752364134/lathvy.png)
+> _Born in the midst of the Hasian Invasion of Estal, the Lathvy Religion tells of a balance between two Gods - Ara, the good God and Loys, the evil God. Although their battle cannot be interfered with, Lathvites believe that they can influence the power of each God through worship and spreading their faith._
+
+### Rini
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578990356942998/rini.png)
+> _Rini lathvy is a militaristic religion created by Nafan and Kachik crusaders. It is very similar to Traditional Lathvy, but has an almost heretical obsession with the destruction of Yomtanians, the pleasing of Ara as well as their Nafan heritage._
+
+### Rochoni
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578921960419488/rochoni.png)
+> _Rochoni is a more loose denomination of Lathvy, which arose and is most popular in the northern regions of Estal. It revolves around the belief that Ara does not need the support of his followers to fight Loys and the Yomtanians._
+
+### Harmonic
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578921746513940/harmonic.png)
+> _Harmonic lathvy is a very strict interpretation of Lathvy, founded by the daughter of Syadon after the fall of the Nafan Empire. It holds that Ara and Loys should be worshipped side by side as they are equals._
