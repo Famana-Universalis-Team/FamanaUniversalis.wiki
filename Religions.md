@@ -7,6 +7,11 @@
 
 # Oppian
 
+# Deities
+
+All Oppian nations share the same set of Deities.
+
+
 ## Western Oppian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578990797328544/eastoppian.png)
 > _The traditional religion of the Oppian Empire. Held together by the crown of Emintas and the power of the emperor, it has fallen into disarray since the collapse of the empire, and violent wars in Oppia with people now seeking an alternative._
