@@ -169,7 +169,7 @@ The Urbaxan religion does not exist in any provinces or nations in 212, nor does
 > A collection of ancient traditions and beliefs popular among the Gotzlic people.
 
 ### Lukscha
-> This section may contain details or mechanics not yet present on the Steam version as of 1.3.1
+> _This section may contain details or mechanics not yet present on the Steam version as of 1.3.1_
 
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578921088000050/lukscha.png)
 > The Lukscha religion is a collection of tribal customs and beliefs. Moon worship is a major part of the religion.
