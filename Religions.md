@@ -11,9 +11,13 @@
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578990797328544/eastoppian.png)
 > _The traditional religion of the Oppian Empire. Held together by the crown of Emintas and the power of the emperor, it has fallen into disarray since the collapse of the empire, and violent wars in Oppia with people now seeking an alternative._
 
+**Advisor Costs:** -10%
+**Leaders without upkeep:** +1
+
 ### Eastern Oppian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578991464226816/westoppian.png)
 > _A branch derived from the traditional Oppian faith, influenced by the religions of the eastern Gomic and Ga Xal, created by forced settlers in the east._
+
 
 ### Reformed Oppian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578991682322432/woppian.png)
