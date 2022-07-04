@@ -111,3 +111,33 @@ The Vaximorian religion does not exist in any provinces or nations in 212, nor d
 ### Va
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578940763488356/va.png)
 > _Va is the religion of the isolationist Vanoman state, promoting the self interest of the Vanomans over cooperation. Adherents of Va beleive in a trinity of gods who watch over the Vanoman people, and the Vanoman people only._
+
+# Agmagozi
+
+### Dorroman
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578940469870662/dorroman.png)
+> _Dorroman is the state religion of the Dorroman people, believing in a strict caste system, and a philosophy following one's destiny as serving one of four Gods representing the seasons._
+
+### Qanoyan
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578940222419014/qamon.png)
+> _Qanoyan is an offshoot religion of the Qamon faith. Its isolation from previous Qamoni centres as well as new light on the ruins of the old Agmagozi empire has led to significant religious reform._
+
+### Qamon
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578940222419014/qamon.png)
+> _Qamon was once the dominant religion in the House of Avusqamon, but with the Dorroman invasions, it has since fallen apart, and it is a dying religion._
+
+### Agmagoz
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578940222419014/qamon.png)
+> __
+
+The Agmagoz religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
+
+### Tombasa
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578940222419014/qamon.png)
+> _Tombasa is an ethnic religion built on xenophobia, mistrust of outsiders, paranoia, and the appointement of a Tombasor to protect the Tomban People._
+
+### Urbaxan
+![]()
+> _ _
+
+The Urbaxan religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
