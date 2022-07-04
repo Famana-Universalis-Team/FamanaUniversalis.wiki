@@ -191,6 +191,17 @@ Vaximorian nations can select Protestant-style Aspects of Faith, representing va
 
 **Diplomatic Relations** +1
 
+### Syncretic Faiths
+
+Eastern Gomic can syncretise other faiths like Tengri.
+Bonus list TBF, but here are important ones:
+
+| Religion | Bonus |
+| --- | --- |
+|Lathvy|**Possible Advisors:** +1, **Tolerance of the True Faith:** +1|
+|Bamali|**Idea Cost:** -10%, **Change Rival Cost:** -50%|
+|Aresian|**Trade Efficiency:** +5%, **Tolerance of Heathens:** +1|
+
 ## Pawani
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578922904133702/pawani.png)
 > _Pawani represents the religious beliefs of the Pawani people, primarily polytheistic worship of a pantheon of Gods, who are usually presented as Dragons._
