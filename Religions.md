@@ -342,6 +342,96 @@ Va uses the Deities mechanic.
 | Iderata |_Iderata is the goddess of trade, sailors and the sea._|**Ship Trade Power:** +20%, **Diplomatic Technology Cost:** -15%|
 | Diggiol |_Diggiol is the warrior goddess of cunning, courage and the sky._|**Land Attrition:** -10%, **Military Technology Cost:** -15%|
 
+# Tonmo
+
+## Tonmo
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578939295477830/tonmo.png)
+> Tonmo is a religion focusing on one's relationship with the Gods and heavens, which are transcendant entities often represented by the clouds.
+
+**Shock Damage** +10%
+
+**Cavalry to Infantry ratio** +25%
+
+### Church Power
+
+Tonmo uses Anglican Church Power.
+
+| Action | Cost | Description | Bonus |
+| --- | --- | --- | -- |
+| Assemble the Chiefs | 200 | _Our nation is at war! To help with the war effort, we may call upon the chiefs of our lands to meet in our capital, to discuss our strategy and tactics going forward._ | Fires an event which allows the player to pick from a variety of temporary powerful military bonuses.|
+| Recruit a Warlord | 100 | _Our hordes are powerful, but they lack a great leader to rally around. We need a general of the highest calibre to lead our armies! A warlord from the tribes will serve us well._ | Gain General with 40 tradition |
+| Hold War Ceremonies | 200 | _To prepare our people for war, we will hold a grand festival with all sorts of religious and tribal ceremonies._ | Gain 100 Military Power |
+| Raise Horde | 100 | _The hordes are ready to be unleashed. Our enemies will tremble before the might of our endless horsemen._ | Gain a large amount of Manpower |
+| Destabilize Rivals | 100 | _By arming Tonmo radicals in foreign lands, we can help sow instability in our enemies' midst._ | A random rival country will lose 1 stability |
+
+# Washoom
+
+## Washoom
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578939974946877/geopyopian.png)
+> Washoom is a religion that believes that objects all around us have their own spiritual energy, in addition to humans. The holiest site in the faith is the Washoom mountain, which is believed to have the greatest collection of this energy anywhere on the planet.
+
+**Production Efficiency** +10%
+
+**Regiment Costs** -20%
+
+### Isolationism
+
+Washoom uses the isolationism mechanic:
+
+| Tier | Name | Bonus |
+| --- | --- | --- |
+| 0 | Endless Crusade | **Development Cost:** +15%, **Production Efficiency:** -15%, **Diplomatic Reputation:** -3, **Missionary Strength vs Heathens:** +2%, **Core-Creation Cost:** -10%, **Permanent Casus Belli against neighboring Heretics and Heathens. |
+| 1 | Religious Zeal | **Development Cost:** +5%, **Production Efficiency:** -5%, **Missionaries:** +1 |
+| 2 | Foreign Missions | **Global Trade Power:** +10%, **Improve Relations:** +20% |
+| 3 | Shun Outside Influence | **Development Cost:** -5%, **Production Efficiency:** +5%, **stability Cost Modifier:** -10%, **Diplomatic Relations:** -2, **Governing Capacity Modifier:** -10%, **Global Prosperity Growth:** +0.25 |
+| 4 | Inward Perfection | **Development Cost:** -10%, **Production Efficiency:** +10%, **Stability Cost Modifier:** -15%, **All Power Costs:** -5%, **Diplomatic Relations:** -3, **Stability Hit to Declare War:** +1, **Governing Capacity Modifier:** -25%, **Global Prosperity Growth:** +0.50 |
+
+# North Estali
+
+## Torviya
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578922199502958/torviya.png)
+> The Torviya religion represents the various tribal beliefs of the Naravami people. Adherents of Torviya have varying regional differences, but generally, they believe in the ice gods beyond the great Naravami Mountains. Animal sacrifice plays a major part.
+
+**Naval Force Limit Modifier** -10%
+
+**Galley Combat Ability** +10%
+
+## Ordic
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578922530848829/ordic.png)
+> The Ordic faith is a collection of ancient barbarian traditions and beliefs. With the conversion of the major Ordic kingdoms to the Lathvy faith, it is a dying religion.
+
+**Looting Speed** +25%
+
+**Shock Damage Recieved** -10%
+
+## Gotzli
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578921461305514/gotzlic.png)
+> A collection of ancient traditions and beliefs popular among the Gotzlic people.
+
+**Stability Cost Modifier** -10%
+
+**Fort Defense** +10%
+
+## Lukscha
+> _This section may contain details or mechanics not yet present on the Steam version as of 1.3.1_
+
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578921088000050/lukscha.png)
+> The Lukscha religion is a collection of tribal customs and beliefs. Moon worship is a major part of the religion.
+
+**Attrition for Enemies** +1
+
+**War Exhaustion** -0.05
+
+# Gadan
+
+## Gadan
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578974515036312/gadan.png)
+> Gadan is a religion that emerged in southern Ga Xal, based on the worship of select important historical figures. A series of important kings are seen as holy and depicted as demi-gods.
+
+**Improve Relations** +15%
+
+**Leader cost** -10%
+
 # Agmagozi
 
 ## Dorroman
@@ -393,69 +483,3 @@ Va uses the Deities mechanic.
 **Chance of a New Heir** +100%
 
 The Urbaxan religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
-
-# Tonmo
-
-## Tonmo
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578939295477830/tonmo.png)
-> Tonmo is a religion focusing on one's relationship with the Gods and heavens, which are transcendant entities often represented by the clouds.
-
-**Shock Damage** +10%
-
-**Cavalry to Infantry ratio** +25%
-
-# Washoom
-
-## Washoom
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578939974946877/geopyopian.png)
-> Washoom is a religion that believes that objects all around us have their own spiritual energy, in addition to humans. The holiest site in the faith is the Washoom mountain, which is believed to have the greatest collection of this energy anywhere on the planet.
-
-**Production Efficiency** +10%
-
-**Regiment Costs** -20%
-
-# North Estali
-
-## Torviya
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578922199502958/torviya.png)
-> The Torviya religion represents the various tribal beliefs of the Naravami people. Adherents of Torviya have varying regional differences, but generally, they believe in the ice gods beyond the great Naravami Mountains. Animal sacrifice plays a major part.
-
-**Naval Force Limit Modifier** -10%
-
-**Galley Combat Ability** +10%
-
-## Ordic
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578922530848829/ordic.png)
-> The Ordic faith is a collection of ancient barbarian traditions and beliefs. With the conversion of the major Ordic kingdoms to the Lathvy faith, it is a dying religion.
-
-**Looting Speed** +25%
-
-**Shock Damage Recieved** -10%
-
-## Gotzli
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578921461305514/gotzlic.png)
-> A collection of ancient traditions and beliefs popular among the Gotzlic people.
-
-**Stability Cost Modifier** -10%
-
-**Fort Defense** +10%
-
-## Lukscha
-> _This section may contain details or mechanics not yet present on the Steam version as of 1.3.1_
-
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578921088000050/lukscha.png)
-> The Lukscha religion is a collection of tribal customs and beliefs. Moon worship is a major part of the religion.
-
-**Attrition for Enemies** +1
-
-**War Exhaustion** -0.05
-
-# Gadan
-
-## Gadan
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578974515036312/gadan.png)
-> Gadan is a religion that emerged in southern Ga Xal, based on the worship of select important historical figures. A series of important kings are seen as holy and depicted as demi-gods.
-
-**Improve Relations** +15%
-
-**Leader cost** -10%
