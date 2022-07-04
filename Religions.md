@@ -34,11 +34,37 @@
 ### Rini
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578990356942998/rini.png)
 > _Rini lathvy is a militaristic religion created by Nafan and Kachik crusaders. It is very similar to Traditional Lathvy, but has an almost heretical obsession with the destruction of Yomtanians, the pleasing of Ara as well as their Nafan heritage._
+The Rini religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
 ### Rochoni
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578921960419488/rochoni.png)
 > _Rochoni is a more loose denomination of Lathvy, which arose and is most popular in the northern regions of Estal. It revolves around the belief that Ara does not need the support of his followers to fight Loys and the Yomtanians._
+The Rochoni religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
 ### Harmonic
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578921746513940/harmonic.png)
+> _Harmonic lathvy is a very strict interpretation of Lathvy, founded by the daughter of Syadon after the fall of the Nafan Empire. It holds that Ara and Loys should be worshipped side by side as they are equals._
+The Harmonic religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
+
+# Gomic Pagan
+
+### Mak
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578921746513940/harmonic.png)
+> _The ancestral pagan religion of the Makyan people, believing in the sun, Um, as their god.\nUm is the main God of the Makyan religion, thought to be the Sun. He oversees the Makyan people, and will guide them through history.\nNivolo is one of the lesser Makyan Gods, symbolized by Famana's moon. Makyan Priests refer to him for his sly personality in matters of trade and espionage.\nHalogan is the main servant of Um, represented by another moon. It is to him that Makyans call to help with military matters._
+
+### Bosisi
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578921746513940/harmonic.png)
+> _Harmonic lathvy is a very strict interpretation of Lathvy, founded by the daughter of Syadon after the fall of the Nafan Empire. It holds that Ara and Loys should be worshipped side by side as they are equals._
+
+### Vaximorian
+![]()
+> _Harmonic lathvy is a very strict interpretation of Lathvy, founded by the daughter of Syadon after the fall of the Nafan Empire. It holds that Ara and Loys should be worshipped side by side as they are equals._
+The Vaximorian religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
+
+### Eastern Gomic
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578921746513940/harmonic.png)
+> _Harmonic lathvy is a very strict interpretation of Lathvy, founded by the daughter of Syadon after the fall of the Nafan Empire. It holds that Ara and Loys should be worshipped side by side as they are equals._
+
+### Pawani
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578921746513940/harmonic.png)
 > _Harmonic lathvy is a very strict interpretation of Lathvy, founded by the daughter of Syadon after the fall of the Nafan Empire. It holds that Ara and Loys should be worshipped side by side as they are equals._
