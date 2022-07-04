@@ -11,7 +11,7 @@
 
 All Oppian nations share the same set of Deities.
 
-|God|Description|Bonus|
+| God | Description | Bonus |
 |---|---|
 |Chigim|_The God of weather and good harvests._|**Development Cost:** -10%, **National Tax Modifier:** +5%|
 |Hovaki|_The God of love. While not as powerful as the others, Hovaki has a dedicated and growing following._|**Diplomatic Reputation:** +1, **Improve Relations:** +20%|
