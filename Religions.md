@@ -93,3 +93,21 @@ The Vaximorian religion does not exist in any provinces or nations in 212, nor d
 ### Morian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578973315473529/morian.png)
 > _One of the four Xalian religions, Morian is special and believes that there is only one God, Mor, who is recognised as a God of fire and war in the other religions._
+
+# Far Eastern Gomic
+
+### Bamali
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578972237541396/bamal.png)
+> _The ancestral religion of the Bamali people, their religion promotes ascetic living while giving offerings to the gods._
+
+### Bilik
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578972485009419/bilik.png)
+> _The Bilik religion believes in the Monster, an entity just outside the borders of Biliku who will kill anyone who leaves. This has led to Biliku's isolationism for its long existance._
+
+### Aresian
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578940960616469/aresia.png)
+> _The Aresian religion believes in Phamsa, a cosmic deity which found Famana, and has since taken care of it, protecting it from the cosmic monster Gachra, and becoming its God._
+
+### Va
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578940763488356/va.png)
+> _Va is the religion of the isolationist Vanoman state, promoting the self interest of the Vanomans over cooperation. Adherents of Va beleive in a trinity of gods who watch over the Vanoman people, and the Vanoman people only._
