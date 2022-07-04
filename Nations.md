@@ -1,0 +1,1 @@
+do something like https://eu4.paradoxwikis.com/Europe_western_regions
