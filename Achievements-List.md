@@ -7,7 +7,7 @@ Ironman must be turned on to see modded achievements in-game.
 |1.2|
 |**From the Ashes**|_As Morsum, restore Moria and convert all of Ga Xal to Morian._|Hard||
 |**Servant of Delk**|_As Delkia, own 50 forts while having no loans._|Hard|2022-06-22, KCM|
-|**Diaspora**|_As Yatia-Blasta, own 20 provinces of Blastan culture by 350._|Insane||
+|**Diaspora**|_As Yatia-Blasta, own 20 provinces of Blastan culture by 350._|Insane|2022-07-04, Astuar|
 |1.3|
 |**Relentless Push West**|_As Fashros, own all of Ga Xal before 300._|Hard|2022-06-25, filip|
 |**For the Clouds**|_Complete the Fashran mission tree._|Medium|2022-06-25, filip|
