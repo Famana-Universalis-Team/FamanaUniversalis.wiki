@@ -12,6 +12,7 @@
 > _The traditional religion of the Oppian Empire. Held together by the crown of Emintas and the power of the emperor, it has fallen into disarray since the collapse of the empire, and violent wars in Oppia with people now seeking an alternative._
 
 **Advisor Costs:** -10%
+
 **Leaders without upkeep:** +1
 
 ## Eastern Oppian
@@ -19,6 +20,7 @@
 > _A branch derived from the traditional Oppian faith, influenced by the religions of the eastern Gomic and Ga Xal, created by forced settlers in the east._
 
 **Cavalry Combat Ability** +10%
+
 **Yearly Army Tradition Decay** -1%
 
 ## Reformed Oppian
@@ -26,6 +28,7 @@
 > _A new religion, seeing the reformation of core principles of the Oppian religion, including the abolishing of Sifa. It is regarded as dangerous, playing with the fire that is introducing new gods, as well as assimilating other religions._
 
 **National Tax Modifier** +10%
+
 **Tolerance of the True Faith** +1
 
 # Pagan
@@ -35,6 +38,7 @@
 > _Animism is the belief that the world is habited by a number of supernatural spiritual beings without any separation of the mundane and spiritual worlds. Spirits may inhabit anything from mountains to lightening depending on the location of the worshippers.\nIn the game Animist religion is as a label for a wide range of beliefs from Hasmal to Saka or Central Estal._
 
 **National Unrest** -1
+
 **Tolerance of the True Faith** +1
 
 # Lathvy
@@ -44,6 +48,7 @@
 > _Born in the midst of the Hasian Invasion of Estal, the Lathvy Religion tells of a balance between two Gods - Ara, the good God and Loys, the evil God. Although their battle cannot be interfered with, Lathvites believe that they can influence the power of each God through worship and spreading their faith._
 
 **Trade Efficiency** +10%
+
 **Diplomatic Reputation** +1
 
 ## Rini
@@ -53,6 +58,7 @@
 The Rini religion does not exist in any provinces or nations in 212.
 
 **Discipline** +5%
+
 **Core Creation Cost** -25%
 
 ## Rochoni
@@ -62,6 +68,7 @@ The Rini religion does not exist in any provinces or nations in 212.
 The Rochoni religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
 **Technology Cost** -10%
+
 **Improve Relations** +15%
 
 ## Harmonic
@@ -71,6 +78,7 @@ The Rochoni religion does not exist in any provinces or nations in 212, nor does
 The Harmonic religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
 **Stability Cost Modifier** -20%
+
 **Max Promoted Cultures** +1
 
 # Gomic Pagan
@@ -83,11 +91,16 @@ Nivolo is one of the lesser Makyan Gods, symbolized by Famana's moon. Makyan Pri
 Halogan is the main servant of Um, represented by another moon. It is to him that Makyans call to help with military matters._
 
 **Production Efficency** +10%
+
 **Technology cost** -5%
 
 ## Bosisi
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578923126444153/bosisi.png)
 > _Bosisi is the tribal religion of the Antiash people. They believe in a diverse pantheon of gods, with the sun god being most important. It is believed that the sun god will grow stronger and dry up the great sanctuary lake if it is not regularily given sacrifices. In the most dire of times, slaves captured in raids may be sacrificed._
+
+**National Manpower Recovery Speed** +10%
+
+**National Supply Limit Modifier** +10%
 
 ## Vaximorian
 ![]()
@@ -95,13 +108,23 @@ Halogan is the main servant of Um, represented by another moon. It is to him tha
 
 The Vaximorian religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
+**Tolerance of Heretics** +2
+
 ## Eastern Gomic
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578990596014130/egr.png)
 > _An ancient collection of closely related religions, made of independent sects. Once practiced throughout the entire Gomic Sea, they have now been driven to near extinction, and only survive in a few provinces in Jasua, as well as minority communities not represented in the mod._
 
+**Trade Steering** +20%
+
+**Diplomatic Relations** +1
+
 ## Pawani
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578922904133702/pawani.png)
 > _Pawani represents the religious beliefs of the Pawani people, primarily polytheistic worship of a pantheon of Gods, who are usually presented as Dragons._
+
+**Morale of Navies** +10%
+
+**Unjustified Demands** -20%
 
 # Xalian
 
@@ -109,17 +132,33 @@ The Vaximorian religion does not exist in any provinces or nations in 212, nor d
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578972698914887/shirian.png)
 > _One of the four Xalian religions, Shirian believes in the supremacy of Shir, the Air God, and his eternal creations._
 
+**Advisor Costs** -10%
+
+**Diplomatic Reputation** +1
+
 ## Vinian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578973055418368/vinian.png)
 > _One of the four Xalian religions, Vinian believes in the supremacy of Vin, the Water God, and his eternal creations._
+
+**Development Cost** -10%
+
+**Morale of Navies** +10%
 
 ## Delkian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578973965594714/delkian.png)
 > _One of the four Xalian religions, Delkian believes in the supremacy of Delk, the Earth God, and his eternal creations._
 
+**Tolerance of the True Faith** +2
+
+**Fort Defence** +20%
+
 ## Morian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578973315473529/morian.png)
 > _One of the four Xalian religions, Morian is special and believes that there is only one God, Mor, who is recognised as a God of fire and war in the other religions._
+
+**Production efficiency** +10%
+
+**Infantry Combat Ability** +10%
 
 # Far Eastern Gomic
 
@@ -127,17 +166,33 @@ The Vaximorian religion does not exist in any provinces or nations in 212, nor d
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578972237541396/bamal.png)
 > _The ancestral religion of the Bamali people, their religion promotes ascetic living while giving offerings to the gods._
 
+**Morale of Armies** -10%
+
+**Possible Advisors** +1
+
 ## Bilik
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578972485009419/bilik.png)
 > _The Bilik religion believes in the Monster, an entity just outside the borders of Biliku who will kill anyone who leaves. This has led to Biliku's isolationism for its long existance._
+
+**Stability Cost Modifier** -10%
+
+**Tolerance of the True Faith** +2
 
 ## Aresian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578940960616469/aresia.png)
 > _The Aresian religion believes in Phamsa, a cosmic deity which found Famana, and has since taken care of it, protecting it from the cosmic monster Gachra, and becoming its God._
 
+**Tolerance of Heretics** +2
+
+**Chance of a New Heir** +100%
+
 ## Va
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578940763488356/va.png)
 > _Va is the religion of the isolationist Vanoman state, promoting the self interest of the Vanomans over cooperation. Adherents of Va beleive in a trinity of gods who watch over the Vanoman people, and the Vanoman people only._
+
+**National Tax Modifier**  +10%
+
+**Technology Cost** -5%
 
 # Agmagozi
 
@@ -145,24 +200,49 @@ The Vaximorian religion does not exist in any provinces or nations in 212, nor d
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578940469870662/dorroman.png)
 > _Dorroman is the state religion of the Dorroman people, believing in a strict caste system, and a philosophy following one's destiny as serving one of four Gods representing the seasons._
 
+**Stability Cost Modifier** -10%
+
+**Chance of a New Heir** +100%
+
 ## Qanoyan
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578940222419014/qamon.png)
 > _Qanoyan is an offshoot religion of the Qamon faith. Its isolation from previous Qamoni centres as well as new light on the ruins of the old Agmagozi empire has led to significant religious reform._
+
+**Land Force Limit** +10%
+
+**Chance of a New Heir** +100%
 
 ## Qamon
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578940222419014/qamon.png)
 > _Qamon was once the dominant religion in the House of Avusqamon, but with the Dorroman invasions, it has since fallen apart, and it is a dying religion._
 
+**Technology Cost** -5%
+
+**Chance of a New Heir** +100%
+
 ## Agmagoz
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578940222419014/qamon.png)
+> _The ancient religion of the long-lost Agmagozi empire._
+
+**Max Promoted Cultures** +1
+
+**Chance of a New Heir** +100%
 
 ## Tombasa
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578923428429844/toman.png)
 > _Tombasa is an ethnic religion built on xenophobia, mistrust of outsiders, paranoia, and the appointement of a Tombasor to protect the Tomban People._
 
+**National Tax Modifier** +10%
+
+**Diplomatic Reputation** +1
+
 ## Urbaxan
 ![]()
 > 
+
+**Idea Cost** -10%
+
+**Chance of a New Heir** +100%
 
 The Urbaxan religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
@@ -172,11 +252,19 @@ The Urbaxan religion does not exist in any provinces or nations in 212, nor does
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578939295477830/tonmo.png)
 > Tonmo is a religion focusing on one's relationship with the Gods and heavens, which are transcendant entities often represented by the clouds.
 
+**Shock Damage** +10%
+
+**Cavalry to Infantry ratio** +25%
+
 # Washoom
 
 ## Washoom
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578939974946877/geopyopian.png)
 > Washoom is a religion that believes that objects all around us have their own spiritual energy, in addition to humans. The holiest site in the faith is the Washoom mountain, which is believed to have the greatest collection of this energy anywhere on the planet.
+
+**Production Efficiency** +10%
+
+**Regiment Costs** -20%
 
 # North Estali
 
@@ -184,13 +272,25 @@ The Urbaxan religion does not exist in any provinces or nations in 212, nor does
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578922199502958/torviya.png)
 > The Torviya religion represents the various tribal beliefs of the Naravami people. Adherents of Torviya have varying regional differences, but generally, they believe in the ice gods beyond the great Naravami Mountains. Animal sacrifice plays a major part.
 
+**Naval Force Limit Modifier** -10%
+
+**Galley Combat Ability** +10%
+
 ## Ordic
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578922530848829/ordic.png)
 > The Ordic faith is a collection of ancient barbarian traditions and beliefs. With the conversion of the major Ordic kingdoms to the Lathvy faith, it is a dying religion.
 
+**Looting Speed** +25%
+
+**Shock Damage Recieved** -10%
+
 ## Gotzli
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578921461305514/gotzlic.png)
 > A collection of ancient traditions and beliefs popular among the Gotzlic people.
+
+**Stability Cost Modifier** -10%
+
+**Fort Defense** +10%
 
 ## Lukscha
 > _This section may contain details or mechanics not yet present on the Steam version as of 1.3.1_
@@ -198,8 +298,16 @@ The Urbaxan religion does not exist in any provinces or nations in 212, nor does
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578921088000050/lukscha.png)
 > The Lukscha religion is a collection of tribal customs and beliefs. Moon worship is a major part of the religion.
 
+**Attrition for Enemies** +1
+
+**War Exhaustion** -0.05
+
 # Gadan
 
 ## Gadan
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578974515036312/gadan.png)
 > Gadan is a religion that emerged in southern Ga Xal, based on the worship of select important historical figures. A series of important kings are seen as holy and depicted as demi-gods.
+
+**Improve Relations** +15%
+
+**Leader cost** -10%
