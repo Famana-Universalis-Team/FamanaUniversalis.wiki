@@ -402,10 +402,12 @@ Torviya nations use Protestant Aspects. However, instead of passively gaining ch
 
 | Aspects | Bonus |
 | --- | --- |
-|Search for an Heir| |
-|Search for an Heir| |
-|Search for an Heir| |
-|Search for an Heir| |
+|Search for an Heir|**Advisor Costs:** -10%, **Chance of New Heir:** +50%|
+|Build Naval Defenses|**Naval Combat Bonus off owned coasts:** +2|
+|Launch Hunting Parties|**Production Efficiency:** +10%, **Yearly Army Tradition:** +0.50|
+|Venerate the Gods|**Stability Cost Modifier:** -5%, **Yearly Prestige:** +1|
+|Increase Raiding|**Chance to Capture Enemy Ships:** +50%|
+|Abandon Old Ideas|**Reform Progress Growth:** +15%|
 
 ## Ordic
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578922530848829/ordic.png)
@@ -414,6 +416,18 @@ Torviya nations use Protestant Aspects. However, instead of passively gaining ch
 **Looting Speed** +25%
 
 **Shock Damage Recieved** -10%
+
+### Holy Sites
+
+Ordic nations have 5 holy sites: Nabrosia, Ceanio, Dothia, Brimelon and Borbor.
+
+| Name | Bonus |
+| --- | --- |
+| Holy Sacrifice |**Available Loot:** +50%|
+| Expanding the Tribe |**Expanding the Tribe:** -10%|
+| Embrace Mysticism |**National Unrest:** -1|
+| Integrate Lathvy Beliefs |**Institution Spread:** +25%|
+| Employ Sea Raiders |**Chance to Capture Enemy Ships:** +20%|
 
 ## Gotzli
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578921461305514/gotzlic.png)
