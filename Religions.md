@@ -56,6 +56,18 @@ All Oppian nations share the same set of Deities.
 
 # Lathvy
 
+###Schools
+
+Lathvy schools are shared by all denominations. Currently most of them are exclusive to Traditional Lathvy, but this will change as more content is added.
+
+| School | Description | Bonus | Spawn |
+| --- | --- | --- | --- |
+|Maxan|_The Maxan school of thought holds that all lathvites should unite in an effort to destroy the non-believers and bring Ara as many followers as possible, to aid his battle against Loys._|**Reinforce Speed:** +10%|Exists in 212|
+|Pextoglazian|_The Pextoglazian school of thought holds that conversion to lathvy should always be voluntary. A forceful conversion does not give any power to Ara, they say._|**Aggressive Expansion Impact:** -10%|Exists in 212|
+|Nafan|_The Nafan school of thought holds that all true lathvites must fight against Loys personally, and that the battle can take the form of prayer, or fighting against the Yomtanians, who are seen as minions of Loys._|**Missionaries:** +1|"The Eclipse" event|
+|Walaran|_The Walaran school is one of many schools that arose following the collapse of Pextoglazia, Focused on the High Priest of Vapalim more so than Pomlen, it is considered more conservative, as well as local._|**Production Efficency:** +10%|Walara forms and chooses to be a theocracy|
+|Celzion|_The Celzian School was the dominant school following the collapse of Pextoglazia. It keeps much of the same religious belief, but disputes the authority of the High Priest of Pomlen. It is more decentralised, focusing on a council of Bishops instead._|**Idea Cost** -10%|The "Council of Celzion" event|
+
 ## Lathvy
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578975752364134/lathvy.png)
 > _Born in the midst of the Hasian Invasion of Estal, the Lathvy Religion tells of a balance between two Gods - Ara, the good God and Loys, the evil God. Although their battle cannot be interfered with, Lathvites believe that they can influence the power of each God through worship and spreading their faith._
@@ -63,6 +75,15 @@ All Oppian nations share the same set of Deities.
 **Trade Efficiency** +10%
 
 **Diplomatic Reputation** +1
+
+#Piety
+
+Lathvy uses vanilla Muslim Piety, however where in vanilla both sides give bonuses, in FU one is decisively negative. Players must balance Loys and Ara.
+
+| Allegiance | Modifiers |
+| --- | --- |
+| 100 to Ara | **Technology Cost:** -10%, **Tolerance of the True Faith:** +2, **Diplomatic Reputation:** +3, **Clergy Loyalty Equilibrium:** +10% |
+| 100 to Loys | **Morale of Armies:** +15%, **National Manpower Modifier:** +33%, **Tolerance of the True Faith:** -3, **Diplomatic Reputation:** -3, **Improve Relations:** -33%, **Clergy Loyalty Equilibrium:** -20% |
 
 ## Rini
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578990356942998/rini.png)
@@ -73,6 +94,21 @@ The Rini religion does not exist in any provinces or nations in 212.
 **Discipline** +5%
 
 **Core Creation Cost** -25%
+
+#Aspects
+
+Rini uses Protestant Aspects.
+
+| Aspect | Description | Bonus |
+| --- | --- | --- |
+| Canonise the Igealbidon | _The Igealbidon tells us of the rise of Nafa and our relation with Yomtanians. If we made it a holy book, more people will understand our viewpoint._ | **Stability Cost Modifier:** -10% |
+| Holy Draft | _The struggle between Ara and Loys is not just in one's mind, but must also be shown on the battlefield._ | **Manpower Recovery Speed:** +10% |
+| Crush the Yomtanians | _We must break the delicate balance of continents and interfere with Makan if we want to truly win the eternal war._ | **Global Settler Increase:** +15 |
+| Purge Heretics | _Demonise all yomtanians and purge those who believe otherwise._ | **Missionary Strength:** +1% |
+| Bishop Soldiers | _In Traditional Lathvy, the bishops were all pacifists who preferred to wage a spiritual war. We will change this and make our bishops into generals._ | **Morale of Armies:** -+5% |
+| Unite the Amatanians | _A shattered amatanian world cannot fight the yomtanians - we must lead the unification._ | **Improve Relations:** +10% |
+| Successor of the Eclipse | _Nafa is truly the greatest state to ever exist - it is only reasonable that we are its reincarnation._ | **Aggressive Expansion Impact:** -5% |
+| Reinvent the Churches | _The design of traditional churches is unfit for our purpose. We must redesign them so that we can broadcast our power._ | **National Tax Modifier:** +5% |
 
 ## Rochoni
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578921960419488/rochoni.png)
