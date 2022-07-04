@@ -216,10 +216,16 @@ Elwait uses Protestant Aspects, representing different "Myths" in their religion
 
 | Aspect | Description | Bonus |
 | --- | --- | --- |
-| Myth of Asura | Asura is the dragon of merchants and the guardian of traders and travelers. It is said that Asura is the one who blows the strongest winds to help worthy ones on their journeys. |  |
-| Myth of Asura | Asura is the dragon of merchants and the guardian of traders and travelers. It is said that Asura is the one who blows the strongest winds to help worthy ones on their journeys. |  |
-| Myth of Asura | Asura is the dragon of merchants and the guardian of traders and travelers. It is said that Asura is the one who blows the strongest winds to help worthy ones on their journeys. |  |
-| Myth of Asura | Asura is the dragon of merchants and the guardian of traders and travelers. It is said that Asura is the one who blows the strongest winds to help worthy ones on their journeys. |  |
+| Myth of Asura | Asura is the dragon of merchants and the guardian of traders and travelers. It is said that Asura is the one who blows the strongest winds to help worthy ones on their journeys. | **Trade Efficency:** +5%, **Production Efficency:** +5% |
+| Myth of Ojasi | Ojasi is the dragon of honor. Those who live honestly and pay their taxes are said to be given good fortune by this beast. | **National Tax Modifier:** +5%, **Yearly Corruption:** -0.05 |
+| Myth of Thulelu | Thulelu is the dragon of builders and dreamers. Those who dare to think big will be greatly rewarded by this dragon, it is said. | **Development Cost:** -5% |
+| Myth of Iton | Iton is the king of the dragons, and the guardian of good rulers. Iton will help those who rule justly to succeed in their endeavors, and curse greedy rulers with poor fortune. | **Missionary Strength:** +1%, **Yearly Legitimacy:** +0.25 |
+| Myth of Skugel | Skugel is the war dragon and the guardian of brave soldiers. Warriors who show true bravery will be rewarded with strength and valor. | **Core-Creation Cost:** -5%, **Province War Score:** -5% |
+| Myth of Yucabru | Yucabru is the guardian dragon of the great city of Pexamol. Those who call upon this dragon will see their cities well-protected. | **Fort Defense:** +10%, **Garrison Size:** +10% |
+| Myth of Gilo | Gilo is the dragon of wits and intelligence. This is the smartest dragon, and makes sure those who dare to test new ideas will be rewarded with success and wealth. | **Technology Cost:** -5%, **Global Prosperity Growth:** +0.10 |
+| Myth of Stronix | Stronix is the dragon of sunrises and sunsets. It is said that he is the one who carries the dead to the afterlife. | **Morale of Armies:** +5%, **Morale of Navies:**, +5% |
+| Myth of Alechai | Alechai is the dragon of wealth. It is said that those who follow him will receive great riches. | **Global Trade Power:** +5%, **Goods Produces Modifier:** +5% |
+| Myth of Stox | Stox is the dragon of love and faith, and the guardian of the pious. Those who worship all of the dragons equally will receive the greatest of rewards, it is said. | **Manpower in True Faith provinces:** +15% |
 
 # Xalian
 
