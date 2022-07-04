@@ -380,7 +380,7 @@ Washoom uses the isolationism mechanic:
 
 | Tier | Name | Bonus |
 | --- | --- | --- |
-| 0 | Endless Crusade | **Development Cost:** +15%, **Production Efficiency:** -15%, **Diplomatic Reputation:** -3, **Missionary Strength vs Heathens:** +2%, **Core-Creation Cost:** -10%, **Permanent Casus Belli against neighboring Heretics and Heathens. |
+| 0 | Endless Crusade | **Development Cost:** +15%, **Production Efficiency:** -15%, **Diplomatic Reputation:** -3, **Missionary Strength vs Heathens:** +2%, **Core-Creation Cost:** -10%, **Permanent Casus Belli against neighboring Heretics and Heathens.**|
 | 1 | Religious Zeal | **Development Cost:** +5%, **Production Efficiency:** -5%, **Missionaries:** +1 |
 | 2 | Foreign Missions | **Global Trade Power:** +10%, **Improve Relations:** +20% |
 | 3 | Shun Outside Influence | **Development Cost:** -5%, **Production Efficiency:** +5%, **stability Cost Modifier:** -10%, **Diplomatic Relations:** -2, **Governing Capacity Modifier:** -10%, **Global Prosperity Growth:** +0.25 |
@@ -395,6 +395,14 @@ Washoom uses the isolationism mechanic:
 **Naval Force Limit Modifier** -10%
 
 **Galley Combat Ability** +10%
+
+### Aspects
+
+Torviya nations use Protestant Aspects. However, instead of passively gaining church power, they gain it by raiding coasts, winning battles and winning wars; and lose it by losing wars. Church power can be used to unlock the following:
+
+| Aspects | Bonus |
+| --- | --- |
+|Search for an Heir| |
 
 ## Ordic
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578922530848829/ordic.png)
