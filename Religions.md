@@ -56,7 +56,7 @@ All Oppian nations share the same set of Deities.
 
 # Lathvy
 
-###Schools
+### Schools
 
 Lathvy schools are shared by all denominations. Currently most of them are exclusive to Traditional Lathvy, but this will change as more content is added.
 
@@ -76,7 +76,7 @@ Lathvy schools are shared by all denominations. Currently most of them are exclu
 
 **Diplomatic Reputation** +1
 
-#Piety
+### Piety
 
 Lathvy uses vanilla Muslim Piety, however where in vanilla both sides give bonuses, in FU one is decisively negative. Players must balance Loys and Ara.
 
@@ -95,7 +95,7 @@ The Rini religion does not exist in any provinces or nations in 212.
 
 **Core Creation Cost** -25%
 
-#Aspects
+### Aspects
 
 Rini uses Protestant Aspects.
 
