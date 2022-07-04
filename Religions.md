@@ -11,13 +11,14 @@
 
 All Oppian nations share the same set of Deities.
 
-|--------|--------|
-|Chigim|**Development Cost:** -10%, **National Tax Modifier:** +5%|
-|Hovaki|**Diplomatic Reputation:** +1, **Improve Relations:** +20%|
-|Jayla|**Discipline:** +5%, **Aggressive Expansion Impact:** +10%|
-|Nima|**Technology Cost:** -5%, **Idea Cost:** -5%|
-|Roh|**Missionaries:** +1, **Missionary Strength:** +1%|
-|Yorlox|**Prestige Decay:** -1%, **Siege Ability:** +10%|
+|God|Description|Bonus|
+|---|---|
+|Chigim|_The God of weather and good harvests._|**Development Cost:** -10%, **National Tax Modifier:** +5%|
+|Hovaki|_The God of love. While not as powerful as the others, Hovaki has a dedicated and growing following._|**Diplomatic Reputation:** +1, **Improve Relations:** +20%|
+|Jayla|_The God of war and conquest._|**Discipline:** +5%, **Aggressive Expansion Impact:** +10%|
+|Nima|_The God of knowledge and scholars._|**Technology Cost:** -5%, **Idea Cost:** -5%|
+|Roh|_The God of the stars and a manifestation of the divine._|**Missionaries:** +1, **Missionary Strength:** +1%|
+|Yorlox|_The God of luck. Usually believed to be the most powerful of the Gods._|**Prestige Decay:** -1%, **Siege Ability:** +10%|
 
 ## Western Oppian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578990797328544/eastoppian.png)
