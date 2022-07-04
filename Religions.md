@@ -133,7 +133,7 @@ The Vaximorian religion does not exist in any provinces or nations in 212, nor d
 The Agmagoz religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
 ### Tombasa
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578940222419014/qamon.png)
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578923428429844/toman.png)
 > _Tombasa is an ethnic religion built on xenophobia, mistrust of outsiders, paranoia, and the appointement of a Tombasor to protect the Tomban People._
 
 ### Urbaxan
@@ -141,3 +141,40 @@ The Agmagoz religion does not exist in any provinces or nations in 212, nor does
 > 
 
 The Urbaxan religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
+
+# Tonmo
+
+### Tonmo
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578939295477830/tonmo.png)
+> Tonmo is a religion focusing on one's relationship with the Gods and heavens, which are transcendant entities often represented by the clouds.
+
+# Washoom
+
+### Washoom
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578939974946877/geopyopian.png)
+> Washoom is a religion that believes that objects all around us have their own spiritual energy, in addition to humans. The holiest site in the faith is the Washoom mountain, which is believed to have the greatest collection of this energy anywhere on the planet.
+
+# North Estali
+
+### Torviya
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578922199502958/torviya.png)
+> The Torviya religion represents the various tribal beliefs of the Naravami people. Adherents of Torviya have varying regional differences, but generally, they believe in the ice gods beyond the great Naravami Mountains. Animal sacrifice plays a major part.
+
+### Ordic
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578922530848829/ordic.png)
+> The Ordic faith is a collection of ancient barbarian traditions and beliefs. With the conversion of the major Ordic kingdoms to the Lathvy faith, it is a dying religion.
+
+### Gotzli
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578921461305514/gotzlic.png)
+> A collection of ancient traditions and beliefs popular among the Gotzlic people.
+
+### Lukscha
+> This section may contain details or mechanics not yet present on the Steam version as of 1.3.1
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578921088000050/lukscha.png)
+> The Lukscha religion is a collection of tribal customs and beliefs. Moon worship is a major part of the religion.
+
+# Gadan
+
+### Gadan
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578974515036312/gadan.png)
+> Gadan is a religion that emerged in southern Ga Xal, based on the worship of select important historical figures. A series of important kings are seen as holy and depicted as demi-gods.
