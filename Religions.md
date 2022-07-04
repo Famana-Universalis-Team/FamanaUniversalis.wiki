@@ -11,6 +11,12 @@
 
 All Oppian nations share the same set of Deities.
 
+|Chigim|**Development Cost:** -10%, **National Tax Modifier:** +5%|
+|Hovaki|**Diplomatic Reputation:** +1, **Improve Relations:** +20%|
+|Jayla|**Discipline:** +5%, **Aggressive Expansion Impact:** +10%|
+|Nima|**Technology Cost:** -5%, **Idea Cost:** -5%|
+|Roh|**Missionaries:** +1, **Missionary Strength:** +1%|
+|Yorlox|**Prestige Decay:** -1%, **Siege Ability:** +10%|
 
 ## Western Oppian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578990797328544/eastoppian.png)
