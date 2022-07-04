@@ -34,37 +34,62 @@
 ### Rini
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578990356942998/rini.png)
 > _Rini lathvy is a militaristic religion created by Nafan and Kachik crusaders. It is very similar to Traditional Lathvy, but has an almost heretical obsession with the destruction of Yomtanians, the pleasing of Ara as well as their Nafan heritage._
+
 The Rini religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
 ### Rochoni
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578921960419488/rochoni.png)
 > _Rochoni is a more loose denomination of Lathvy, which arose and is most popular in the northern regions of Estal. It revolves around the belief that Ara does not need the support of his followers to fight Loys and the Yomtanians._
+
 The Rochoni religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
 ### Harmonic
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578921746513940/harmonic.png)
 > _Harmonic lathvy is a very strict interpretation of Lathvy, founded by the daughter of Syadon after the fall of the Nafan Empire. It holds that Ara and Loys should be worshipped side by side as they are equals._
+
 The Harmonic religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
 # Gomic Pagan
 
 ### Mak
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578921746513940/harmonic.png)
-> _The ancestral pagan religion of the Makyan people, believing in the sun, Um, as their god.\nUm is the main God of the Makyan religion, thought to be the Sun. He oversees the Makyan people, and will guide them through history.\nNivolo is one of the lesser Makyan Gods, symbolized by Famana's moon. Makyan Priests refer to him for his sly personality in matters of trade and espionage.\nHalogan is the main servant of Um, represented by another moon. It is to him that Makyans call to help with military matters._
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578991057391686/mak.png)
+> _The ancestral pagan religion of the Makyan people, believing in the sun, Um, as their god.
+Um is the main God of the Makyan religion, thought to be the Sun. He oversees the Makyan people, and will guide them through history.
+Nivolo is one of the lesser Makyan Gods, symbolized by Famana's moon. Makyan Priests refer to him for his sly personality in matters of trade and espionage.
+Halogan is the main servant of Um, represented by another moon. It is to him that Makyans call to help with military matters._
 
 ### Bosisi
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578921746513940/harmonic.png)
-> _Harmonic lathvy is a very strict interpretation of Lathvy, founded by the daughter of Syadon after the fall of the Nafan Empire. It holds that Ara and Loys should be worshipped side by side as they are equals._
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578923126444153/bosisi.png)
+> _Bosisi is the tribal religion of the Antiash people. They believe in a diverse pantheon of gods, with the sun god being most important. It is believed that the sun god will grow stronger and dry up the great sanctuary lake if it is not regularily given sacrifices. In the most dire of times, slaves captured in raids may be sacrificed._
 
 ### Vaximorian
 ![]()
-> _Harmonic lathvy is a very strict interpretation of Lathvy, founded by the daughter of Syadon after the fall of the Nafan Empire. It holds that Ara and Loys should be worshipped side by side as they are equals._
+> _A religion present solely in Vaximor. The people following this religion believe in 7 celestial gods who constantly battle each other for power._
+
 The Vaximorian religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
 ### Eastern Gomic
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578921746513940/harmonic.png)
-> _Harmonic lathvy is a very strict interpretation of Lathvy, founded by the daughter of Syadon after the fall of the Nafan Empire. It holds that Ara and Loys should be worshipped side by side as they are equals._
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578990596014130/egr.png)
+> _An ancient collection of closely related religions, made of independent sects. Once practiced throughout the entire Gomic Sea, they have now been driven to near extinction, and only survive in a few provinces in Jasua, as well as minority communities not represented in the mod._
 
 ### Pawani
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578921746513940/harmonic.png)
-> _Harmonic lathvy is a very strict interpretation of Lathvy, founded by the daughter of Syadon after the fall of the Nafan Empire. It holds that Ara and Loys should be worshipped side by side as they are equals._
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578922904133702/pawani.png)
+> _Pawani represents the religious beliefs of the Pawani people, primarily polytheistic worship of a pantheon of Gods, who are usually presented as Dragons._
+
+# Xalian
+
+### Shirian
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578972698914887/shirian.png)
+> _One of the four Xalian religions, Shirian believes in the supremacy of Shir, the Air God, and his eternal creations._
+
+### Vinian
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578973055418368/vinian.png)
+> _One of the four Xalian religions, Vinian believes in the supremacy of Vin, the Water God, and his eternal creations._
+
+### Delkian
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578973965594714/delkian.png)
+> _One of the four Xalian religions, Delkian believes in the supremacy of Delk, the Earth God, and his eternal creations._
+
+### Morian
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578973315473529/morian.png)
+> _One of the four Xalian religions, Morian is special and believes that there is only one God, Mor, who is recognised as a God of fire and war in the other religions._
