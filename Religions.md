@@ -143,6 +143,16 @@ Halogan is the main servant of Um, represented by another moon. It is to him tha
 
 **Technology cost** -5%
 
+### Fervor
+
+Makyan nations can choose to dedicate their worship to Um or one of his servants, using the Fervor mechanic:
+
+| Deity | Bonus |
+| --- | --- |
+|Nivolo| **Global Trade Power:** +15%, **Spy Network Construction:** +20% |
+|Um| **Missionary Strength:** +1%, **Core-Creation Cost:** -10%  |
+|Halogan| **Land Maintenance Modifier:** -10%, **Movement Speed:** +10%  |
+
 ## Bosisi
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578923126444153/bosisi.png)
 > _Bosisi is the tribal religion of the Antiash people. They believe in a diverse pantheon of gods, with the sun god being most important. It is believed that the sun god will grow stronger and dry up the great sanctuary lake if it is not regularily given sacrifices. In the most dire of times, slaves captured in raids may be sacrificed._
@@ -158,6 +168,20 @@ Halogan is the main servant of Um, represented by another moon. It is to him tha
 The Vaximorian religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
 **Tolerance of Heretics** +2
+
+### Aspects
+
+Vaximorian nations can select Protestant-style Aspects of Faith, representing various celestial bodies:
+
+| Deity | Description | Bonus |
+| --- | --- | --- |
+|Nivolo| _Nivolo is the God of Defense. Due to his rocky appearance he is an excellent protector._ |**Discipline:** +5%, **Shock Damage Received:** -5%|
+|Halogan| _Halogan is the God of War, who, unlike Nivolo, uses his appearance for attack._ |**Monthly War Exhaustion:** -0.10, **Siege Ability:** +15%|
+|Tarkoo| _Tarkoo is the God of Wealth. He often bribes other gods to fight each other._ |**National Tax Modifier:** +15%, **Yearly Inflation Reduction:** +0.10|
+|Fiskoo| _Fiskoo is the God of Luck. He is the most popular one because of his reddish appearance._ |**Development Cost:** -10%, **Improve Relations:** +10%|
+|Yastkoo| _Yastkoo is the God of Knowledge. His strategies and decieving tactics often work in his favour._ |**Technology Cost:** -10%, **Institution Spread:** +20%|
+|Um| _The King of all Gods, who is believed to be the strongest among them all._ |**National Manpower Modifier:** +10%, **Core-Creation Cost:** -10%|
+|Chisluv| _The Gods of the Sea, who come fight once in a while before quickly retreating into the abyss again._ |**Ship Durability:** +10%, **Movement Speed:** +20%|
 
 ## Eastern Gomic
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578990596014130/egr.png)
