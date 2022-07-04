@@ -151,7 +151,7 @@ Halogan is the main servant of Um, represented by another moon. It is to him tha
 
 **Technology cost** -5%
 
-Mak is found in the Maky regions.
+Mak is found entirely in the Maky region.
 
 ### Fervor
 
@@ -170,6 +170,8 @@ Makyan nations can choose to dedicate their worship to Um or one of his servants
 **National Manpower Recovery Speed** +10%
 
 **National Supply Limit Modifier** +10%
+
+Bosisi is the main religion found in the Great Desert, including the kingdom of Kurkar.
 
 ## Vaximorian
 ![]()
