@@ -304,7 +304,9 @@ The Xalian faiths make use of Holy Sites. In total, there are four: Xon, Sixan, 
 ### Decadence
 
 Aresia uses Orthodox Mechanics, but they have been flipped on their head. Periodic events will increase the level of Decadence in Aresia, representing the decay of society.
+
 100 Decadence will give **Discipline:** 10%, **Tolerance of the True Faith:** -10, **All Power Costs:** +10%, **Local Construction Costs:** +50%, **Monthly Devastation:** 0.25
+
 Decadence can be reduced through the commissioning of decrees, each of which give a bonus and a debuff:
 
 | Decree | Debuff | Bonus |
@@ -320,6 +322,8 @@ Decadence can be reduced through the commissioning of decrees, each of which giv
 | Sponsor Talented Philosophers |**Institution Spread:** -10%|**Idea Cost:** -15%|
 | Ensure Subject Loyalty |**Yearly Legitimacy:** -0.50|**All Estates' Loyalty Equilibrium:** +15%|
 
+Aresian nations can also implement a "Head Tax" (Metropolitan) in their states. This gives **Local Tax Modifier:** +20%, **Local Recruitment Cost:** -33%.
+
 ## Va
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578940763488356/va.png)
 > _Va is the religion of the isolationist Vanoman state, promoting the self interest of the Vanomans over cooperation. Adherents of Va beleive in a trinity of gods who watch over the Vanoman people, and the Vanoman people only._
@@ -327,6 +331,16 @@ Decadence can be reduced through the commissioning of decrees, each of which giv
 **National Tax Modifier**  +10%
 
 **Technology Cost** -5%
+
+### Deities
+
+Va uses the Deities mechanic.
+
+| Deity | Description | Bonus |
+| --- | --- | --- |
+| Avor |_Avor is the goddess of wisdom, justice and the forest._|**Possible Advisors:** +1, **Administrative Technology Cost:** -15%|
+| Iderata |_Iderata is the goddess of trade, sailors and the sea._|**Ship Trade Power:** +20%, **Diplomatic Technology Cost:** -15%|
+| Diggiol |_Diggiol is the warrior goddess of cunning, courage and the sky._|**Land Attrition:** -10%, **Military Technology Cost:** -15%|
 
 # Agmagozi
 
