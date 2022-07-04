@@ -35,7 +35,7 @@
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578990356942998/rini.png)
 > _Rini lathvy is a militaristic religion created by Nafan and Kachik crusaders. It is very similar to Traditional Lathvy, but has an almost heretical obsession with the destruction of Yomtanians, the pleasing of Ara as well as their Nafan heritage._
 
-The Rini religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
+The Rini religion does not exist in any provinces or nations in 212.
 
 ### Rochoni
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578921960419488/rochoni.png)
