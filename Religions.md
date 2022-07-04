@@ -11,6 +11,7 @@
 
 All Oppian nations share the same set of Deities.
 
+|-----|-----|
 |Chigim|**Development Cost:** -10%, **National Tax Modifier:** +5%|
 |Hovaki|**Diplomatic Reputation:** +1, **Improve Relations:** +20%|
 |Jayla|**Discipline:** +5%, **Aggressive Expansion Impact:** +10%|
