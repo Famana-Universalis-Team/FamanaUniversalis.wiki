@@ -229,6 +229,20 @@ Elwait uses Protestant Aspects, representing different "Myths" in their religion
 
 # Xalian
 
+### Holy Sites
+
+The Xalian faiths make use of Holy Sites. In total, there are four: Xon, Sixan, Morsum and Ximal. Each religion gives different bonuses for holding the Holy Sites.
+
+| Name | Bonus |
+| --- | --- |
+| Strengthen the Government | **Monthly Autonomy Change:** -0.05 |
+| Legions of Truth | **Morale of Armies:** +10% |
+| Belief on the True God | **Missionary Strength:** +1 |
+| **(SHIRIAN ONLY)** Followers of Shir | **Idea Cost:** -10% |
+| **(VINIAN ONLY)** Followers of Vin | **Morale Hit when Losing a Ship:** -33% |
+| **(DELKIAN ONLY)** Followers of Delk | **Fort Maintenance:** -25% |
+| **(MORIAN ONLY)** Followers of Mor | **Recover Army Morale Speed:** + 10% |
+
 ## Shirian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578972698914887/shirian.png)
 > _One of the four Xalian religions, Shirian believes in the supremacy of Shir, the Air God, and his eternal creations._
@@ -286,6 +300,25 @@ Elwait uses Protestant Aspects, representing different "Myths" in their religion
 **Tolerance of Heretics** +2
 
 **Chance of a New Heir** +100%
+
+### Decadence
+
+Aresia uses Orthodox Mechanics, but they have been flipped on their head. Periodic events will increase the level of Decadence in Aresia, representing the decay of society.
+100 Decadence will give **Discipline:** 10%, **Tolerance of the True Faith:** -10, **All Power Costs:** +10%, **Local Construction Costs:** +50%, **Monthly Devastation:** 0.25
+Decadence can be reduced through the commissioning of decrees, each of which give a bonus and a debuff:
+
+| Decree | Debuff | Bonus |
+| --- | --- | --- |
+| Increase Army Training |**National Manpower Modifier:** -5%|**Yearly Army Professionalism:** +2%|
+| Tax Exemption for Traders |**National Tax Modifier:** -5%|**Trade Efficiency:** +15%|
+| Improve Fortifications |**Fort Maintenance:** +10%|**Fort Defense:** +25%|
+| Lower Production Quotas |**Goods Produced Modifier:** -5%|**Production Efficiency:** 15%|
+| Revisit the Integration System |**State Maintenance:** +10%|**Core-Creation Cost:** -10%|
+| Placate Civil Populace |**Yearly Prestige:** -1|**National Unrest:** -3|
+| Appoint Skilled Commanders |**Leaders without upkeep:** -1|**Morale of Armies:** +15%|
+| Nominate New Advisors |**Stability Cost Modifier:** +10%|**Cost of Advisors with Ruler's Culture:** -25%|
+| Sponsor Talented Philosophers |**Institution Spread:** -10%|**Idea Cost:** -15%|
+| Ensure Subject Loyalty |**Yearly Legitimacy:** -0.50|**All Estates' Loyalty Equilibrium:** +15%|
 
 ## Va
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578940763488356/va.png)
