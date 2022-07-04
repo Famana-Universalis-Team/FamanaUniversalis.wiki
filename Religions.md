@@ -403,6 +403,9 @@ Torviya nations use Protestant Aspects. However, instead of passively gaining ch
 | Aspects | Bonus |
 | --- | --- |
 |Search for an Heir| |
+|Search for an Heir| |
+|Search for an Heir| |
+|Search for an Heir| |
 
 ## Ordic
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578922530848829/ordic.png)
