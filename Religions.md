@@ -28,6 +28,8 @@ All Oppian nations share the same set of Deities.
 
 **Leaders without upkeep:** +1
 
+Western Oppian is a religion founs in the Oppian region. Although it dominates the region at the start, it eventually starts losing ground to the Oppian Reformation.
+
 ## Eastern Oppian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578991464226816/westoppian.png)
 > _A branch derived from the traditional Oppian faith, influenced by the religions of the eastern Gomic and Ga Xal, created by forced settlers in the east._
@@ -36,6 +38,8 @@ All Oppian nations share the same set of Deities.
 
 **Yearly Army Tradition Decay** -1%
 
+Eastern Oppian is a religion mostly found in the Hoxoi Coast, as well as Yatia-Blasta.
+
 ## Reformed Oppian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578991682322432/woppian.png)
 > _A new religion, seeing the reformation of core principles of the Oppian religion, including the abolishing of Sifa. It is regarded as dangerous, playing with the fire that is introducing new gods, as well as assimilating other religions._
@@ -43,6 +47,8 @@ All Oppian nations share the same set of Deities.
 **National Tax Modifier** +10%
 
 **Tolerance of the True Faith** +1
+
+Reformed Oppian only begins around Lyposh and Umar, but with events it gains Centres of Reformation and eventually dominates Oppia.
 
 # Pagan
 
@@ -75,6 +81,8 @@ Lathvy schools are shared by all denominations. Currently most of them are exclu
 **Trade Efficiency** +10%
 
 **Diplomatic Reputation** +1
+
+Lathvy is found in Estal, North Jasua, Moxon and regions on Ga Xal, constituting the largest religion at Game Start.
 
 ### Piety
 
@@ -143,6 +151,8 @@ Halogan is the main servant of Um, represented by another moon. It is to him tha
 
 **Technology cost** -5%
 
+Mak is found in the Maky regions.
+
 ### Fervor
 
 Makyan nations can choose to dedicate their worship to Um or one of his servants, using the Fervor mechanic:
@@ -191,6 +201,8 @@ Vaximorian nations can select Deities every ruler, representing various celestia
 
 **Diplomatic Relations** +1
 
+Eastern Gomic is found only in an isolated corridor in Jasua and Aresia. Kinvirel starts off syncretic to Lathvy, Yabonia to Bamali, and Verko to Aresian.
+
 ### Syncretic Faiths
 
 Eastern Gomic can syncretise other faiths like Tengri.
@@ -210,9 +222,11 @@ Bonus list TBF, but here are important ones:
 
 **Unjustified Demands** -20%
 
+Pawani is the state religion of Elwait, and the only place it is found.
+
 ### Aspects
 
-Elwait uses Protestant Aspects, representing different "Myths" in their religion.
+Pawani uses Protestant Aspects, representing different "Myths" in their religion.
 
 | Aspect | Description | Bonus |
 | --- | --- | --- |
@@ -251,6 +265,8 @@ The Xalian faiths make use of Holy Sites. In total, there are four: Xon, Sixan, 
 
 **Diplomatic Reputation** +1
 
+Shirian is found mostly around the North of Ga Xal.
+
 ## Vinian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578973055418368/vinian.png)
 > _One of the four Xalian religions, Vinian believes in the supremacy of Vin, the Water God, and his eternal creations._
@@ -258,6 +274,8 @@ The Xalian faiths make use of Holy Sites. In total, there are four: Xon, Sixan, 
 **Development Cost** -10%
 
 **Morale of Navies** +10%
+
+Vinian is found in the middle band of Ga Xal.
 
 ## Delkian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578973965594714/delkian.png)
@@ -267,6 +285,8 @@ The Xalian faiths make use of Holy Sites. In total, there are four: Xon, Sixan, 
 
 **Fort Defence** +20%
 
+Delkian is found in far Southern Ga Xal and in Delkia.
+
 ## Morian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578973315473529/morian.png)
 > _One of the four Xalian religions, Morian is special and believes that there is only one God, Mor, who is recognised as a God of fire and war in the other religions._
@@ -274,6 +294,8 @@ The Xalian faiths make use of Holy Sites. In total, there are four: Xon, Sixan, 
 **Production efficiency** +10%
 
 **Infantry Combat Ability** +10%
+
+Morian is found in an isolated pocket in South-West Ga Xal. There is no starting Morian Nation, although Morsum and Mariana can be released by Ale Mea.
 
 # Far Eastern Gomic
 
@@ -285,6 +307,8 @@ The Xalian faiths make use of Holy Sites. In total, there are four: Xon, Sixan, 
 
 **Possible Advisors** +1
 
+Bamali is found in North Jasua.
+
 ## Bilik
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578972485009419/bilik.png)
 > _The Bilik religion believes in the Monster, an entity just outside the borders of Biliku who will kill anyone who leaves. This has led to Biliku's isolationism for its long existance._
@@ -293,6 +317,8 @@ The Xalian faiths make use of Holy Sites. In total, there are four: Xon, Sixan, 
 
 **Tolerance of the True Faith** +2
 
+Bilik is found in Biliku. After the fall of Biliku, it's centre moves to Borlebim.
+
 ## Aresian
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578940960616469/aresia.png)
 > _The Aresian religion believes in Phamsa, a cosmic deity which found Famana, and has since taken care of it, protecting it from the cosmic monster Gachra, and becoming its God._
@@ -300,6 +326,8 @@ The Xalian faiths make use of Holy Sites. In total, there are four: Xon, Sixan, 
 **Tolerance of Heretics** +2
 
 **Chance of a New Heir** +100%
+
+Aresian is found around the Aresia region.
 
 ### Decadence
 
@@ -332,6 +360,8 @@ Aresian nations can also implement a "Head Tax" (Metropolitan) in their states. 
 
 **Technology Cost** -5%
 
+Vanoma is the only starting Va nation, and where it is found.
+
 ### Deities
 
 Va uses the Deities mechanic.
@@ -351,6 +381,8 @@ Va uses the Deities mechanic.
 **Shock Damage** +10%
 
 **Cavalry to Infantry ratio** +25%
+
+Tonmo is the state religion of Fashros, and as it expands so does the faith.
 
 ### Church Power
 
@@ -374,6 +406,8 @@ Tonmo uses Anglican Church Power.
 
 **Regiment Costs** -20%
 
+Washoom is the starting religion of Geopyopia and Nozumol.
+
 ### Isolationism
 
 Washoom uses the isolationism mechanic:
@@ -396,6 +430,8 @@ Washoom uses the isolationism mechanic:
 
 **Galley Combat Ability** +10%
 
+Torviya is the dominant region of the Naravam region, as well as of Rdumkatvar.
+
 ### Aspects
 
 Torviya nations use Protestant Aspects. However, instead of passively gaining church power, they gain it by raiding coasts, winning battles and winning wars; and lose it by losing wars. Church power can be used to unlock the following:
@@ -417,6 +453,8 @@ Torviya nations use Protestant Aspects. However, instead of passively gaining ch
 
 **Shock Damage Recieved** -10%
 
+Ordic is found in the Vamanya region, as well as in isolated pockets in Ordica, Maldikia and Nahallia.
+
 ### Holy Sites
 
 Ordic nations have 5 holy sites: Nabrosia, Ceanio, Dothia, Brimelon and Borbor.
@@ -437,6 +475,8 @@ Ordic nations have 5 holy sites: Nabrosia, Ceanio, Dothia, Brimelon and Borbor.
 
 **Fort Defense** +10%
 
+Gotzli is found across Northern Estal.
+
 ## Lukscha
 > _This section may contain details or mechanics not yet present on the Steam version as of 1.3.1_
 
@@ -447,6 +487,8 @@ Ordic nations have 5 holy sites: Nabrosia, Ceanio, Dothia, Brimelon and Borbor.
 
 **War Exhaustion** -0.05
 
+Lukscha is found at the apex of Northern Estal, around the Lukscha sea.
+
 # Gadan
 
 ## Gadan
@@ -456,6 +498,8 @@ Ordic nations have 5 holy sites: Nabrosia, Ceanio, Dothia, Brimelon and Borbor.
 **Improve Relations** +15%
 
 **Leader cost** -10%
+
+Gadan is found in South-West Ga Xal.
 
 # Agmagozi
 
