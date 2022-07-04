@@ -169,9 +169,9 @@ The Vaximorian religion does not exist in any provinces or nations in 212, nor d
 
 **Tolerance of Heretics** +2
 
-### Aspects
+### Deities
 
-Vaximorian nations can select Protestant-style Aspects of Faith, representing various celestial bodies:
+Vaximorian nations can select Deities every ruler, representing various celestial bodies:
 
 | Deity | Description | Bonus |
 | --- | --- | --- |
@@ -209,6 +209,12 @@ Bonus list TBF, but here are important ones:
 **Morale of Navies** +10%
 
 **Unjustified Demands** -20%
+
+### Aspects
+
+Elwait uses Protestant Aspects, representing different "Myths" in their religion.
+
+| Aspect
 
 # Xalian
 
