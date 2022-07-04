@@ -214,7 +214,12 @@ Bonus list TBF, but here are important ones:
 
 Elwait uses Protestant Aspects, representing different "Myths" in their religion.
 
-| Aspect
+| Aspect | Description | Bonus |
+| --- | --- | --- |
+| Myth of Asura | Asura is the dragon of merchants and the guardian of traders and travelers. It is said that Asura is the one who blows the strongest winds to help worthy ones on their journeys. |  |
+| Myth of Asura | Asura is the dragon of merchants and the guardian of traders and travelers. It is said that Asura is the one who blows the strongest winds to help worthy ones on their journeys. |  |
+| Myth of Asura | Asura is the dragon of merchants and the guardian of traders and travelers. It is said that Asura is the one who blows the strongest winds to help worthy ones on their journeys. |  |
+| Myth of Asura | Asura is the dragon of merchants and the guardian of traders and travelers. It is said that Asura is the one who blows the strongest winds to help worthy ones on their journeys. |  |
 
 # Xalian
 
