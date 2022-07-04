@@ -128,7 +128,7 @@ The Vaximorian religion does not exist in any provinces or nations in 212, nor d
 
 ### Agmagoz
 ![](https://cdn.discordapp.com/attachments/747348883524288573/993578940222419014/qamon.png)
-> __
+> 
 
 The Agmagoz religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
 
@@ -138,6 +138,6 @@ The Agmagoz religion does not exist in any provinces or nations in 212, nor does
 
 ### Urbaxan
 ![]()
-> _ _
+> 
 
 The Urbaxan religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
