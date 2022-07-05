@@ -31,7 +31,7 @@ All Oppian nations share the same set of Deities.
 Western Oppian is a religion founs in the Oppian region. Although it dominates the region at the start, it eventually starts losing ground to the Oppian Reformation.
 
 ## Eastern Oppian
-![]((https://cdn.discordapp.com/attachments/747348883524288573/993578990797328544/eastoppian.png)
+![](https://cdn.discordapp.com/attachments/747348883524288573/993578990797328544/eastoppian.png)
 > _A branch derived from the traditional Oppian faith, influenced by the religions of the eastern Gomic and Ga Xal, created by forced settlers in the east._
 
 **Cavalry Combat Ability** +10%
