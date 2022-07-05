@@ -19,7 +19,7 @@ Ironman must be turned on to see modded achievements in-game.
 |**Holk Smash**|_As Holk, deploy 100,000 artillery._|Hard||
 |**Malding**|_As a nation of Maldik culture, have 100% revanchism._|Hard||
 |**1984**|_As Ora Malda, own all Naravami provinces and control New Pexamol._|Hard||
-|**Back With a Vengeance**|_As Yatia-Blasta, form Hovakidra._|Insane||
+|**Back With a Vengeance**|_As Yatia-Blasta, form Hovakidra._|Insane|2022-07-05, Astuar|
 |**Blood Red Moon**|_As Tyarda, unite Emastalia and expel the Kachiks from Stroktur._|Medium||
 |**Z'nestal**|_As Z’ne, own or have a subject own all of Estal._|Insane||
 |**Nobody Lives Forever**|_As Fashros, convert the entire Jasuan region to Tonmo._|Easy|2022-06-24, davicraftlondon|
