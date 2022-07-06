@@ -33,6 +33,6 @@ Ironman must be turned on to see modded achievements in-game.
 |**Warrior Spirit**|_Form Oppia as Fona._|Hard||
 |**Mother Anarchy Loves her Sons**|_Have 1000 development as a Makyan anarchic nation without reforming your nation._|Insane||
 |**Mission Impozumol**|_As Nozumol, survive until 250._|Impossible||
-|**Et tu, Karse?**|_Starting as Karsii, reform into a horde and raze Makykay._|Hard||
+|**Et tu, Karse?**|_Starting as Karsii, reform into a horde and raze Makykay._|Hard|2022-07-06, Ocros|
 |**Jexus Christo**|_As Jexus, own Charist as a core province and finish religious ideas._|Medium||
 |**The Elwaiting Game**|_As Elwait, survive until year 400 while having 10 provinces or less, without changing your religion or culture._|Medium|2022-07-05, Bedzi|
