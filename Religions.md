@@ -174,7 +174,7 @@ Makyan nations can choose to dedicate their worship to Um or one of his servants
 Bosisi is the main religion found in the Great Desert, including the kingdom of Kurkar.
 
 ## Vaximorian
-![]()
+![](https://cdn.discordapp.com/attachments/747348883524288573/994942885499785236/vaximorian.png)
 > _A religion present solely in Vaximor. The people following this religion believe in 7 celestial gods who constantly battle each other for power._
 
 The Vaximorian religion does not exist in any provinces or nations in 212, nor does it have the ability to spawn, and can only be spawned in via the custom nations creator.
@@ -401,7 +401,7 @@ Tonmo uses Anglican Church Power.
 # Washoom
 
 ## Washoom
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578939974946877/geopyopian.png)
+![](https://cdn.discordapp.com/attachments/747348883524288573/994942885835325501/washoom.png)
 > Washoom is a religion that believes that objects all around us have their own spiritual energy, in addition to humans. The holiest site in the faith is the Washoom mountain, which is believed to have the greatest collection of this energy anywhere on the planet.
 
 **Production Efficiency** +10%
@@ -482,7 +482,7 @@ Gotzli is found across Northern Estal.
 ## Lukscha
 > _This section may contain details or mechanics not yet present on the Steam version as of 1.3.1_
 
-![](https://cdn.discordapp.com/attachments/747348883524288573/993578921088000050/lukscha.png)
+![](https://cdn.discordapp.com/attachments/747348883524288573/994942886447681627/lukscha.png)
 > The Lukscha religion is a collection of tribal customs and beliefs. Moon worship is a major part of the religion.
 
 **Attrition for Enemies** +1
@@ -546,7 +546,7 @@ Gadan is found in South-West Ga Xal.
 **Diplomatic Reputation** +1
 
 ## Urbaxan
-![]()
+![](https://cdn.discordapp.com/attachments/747348883524288573/994942886233788486/urbaxan.png)
 > 
 
 **Idea Cost** -10%
