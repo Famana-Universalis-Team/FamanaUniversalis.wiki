@@ -31,7 +31,7 @@ Ironman must be turned on to see modded achievements in-game.
 |**Crusader**|_Starting as Yabonia, have Fashros not exist and own Anmoea as a core province without converting to Tonmo._|Hard||
 |**Never Trust a Jasuan**|_As Kinvirel, stay Eastern Gomic, form Jasua and own Xon, Quanex and Pomlen._|Hard||
 |**Warrior Spirit**|_Form Oppia as Fona._|Hard||
-|**Mother Anarchy Loves her Sons**|_Have 1000 development as a Makyan anarchic nation without reforming your nation._|Insane||
+|**Mother Anarchy Loves her Sons**|_Have 1000 development as a Makyan anarchic nation without reforming your nation._|Hard||
 |**Mission Impozumol**|_As Nozumol, survive until 250._|Impossible||
 |**Et tu, Karse?**|_Starting as Karsii, reform into a horde and raze Makykay._|Hard|2022-07-06, Ocros|
 |**Jexus Christo**|_As Jexus, own Charist as a core province and finish religious ideas._|Medium|2022-07-09, Uther Porcdragon|
