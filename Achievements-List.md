@@ -25,7 +25,7 @@ Ironman must be turned on to see modded achievements in-game.
 |**Nobody Lives Forever**|_As Fashros, convert the entire Jasuan region to Tonmo._|Easy|2022-06-24, davicraftlondon|
 |**Never Trust an Oppian**|_As the Crown Kingdom, form Oppia and restore the empire._|Hard||
 |**Majestaz' Dream**|_As New Pexamol, conquer Oppia, Laglon, Ga Xal and Pextoglazia._|Insane||
-|**The True Lathvyite**|_As Ordica, own Pomlen and have Pextoglazia not exist by 220._|Hard||
+|**The True Lathvyite**|_As Ordica, own Pomlen and have Pextoglazia not exist by 220._|Hard|2022-07-13, Lockrime|
 |**Yabonian Spies**|_As Yabonia, have spy network of size 100 in at least 6 neighboring countries._|Medium||
 |**Third Time's the Charm**|_As Sixan, form Ga Xal and own all of Ga Xal as core provinces._|Hard|2022-06-17, Adartho|
 |**Crusader**|_Starting as Yabonia, have Fashros not exist and own Anmoea as a core province without converting to Tonmo._|Hard||
