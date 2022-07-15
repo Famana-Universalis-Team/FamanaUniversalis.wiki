@@ -16,7 +16,7 @@ Ironman must be turned on to see modded achievements in-game.
 |**Get Rial**|_As Geter, own the province of Rial._|Hard||
 |**Tee Spilled**|_As Delkia, occupy the Bamal area and bring it to 100% devastation._|Hard|2022-06-22, KCM|
 |**Sweet Revenge**|_As Nakoa, unite Aresia and conquer all of Jasua._|Medium||
-|**Holk Smash**|_As Holk, deploy 100,000 artillery._|Hard||
+|**Holk Smash**|_As Holk, deploy 100,000 artillery._|Hard|2022-07-12, filip|
 |**Malding**|_As a nation of Maldik culture, have 100% revanchism._|Hard||
 |**1984**|_As Ora Malda, own all Naravami provinces and control New Pexamol._|Hard||
 |**Back With a Vengeance**|_As Yatia-Blasta, form Hovakidra._|Insane|2022-07-05, Astuar|
