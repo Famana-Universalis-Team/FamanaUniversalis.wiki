@@ -42,7 +42,7 @@ Ironman must be turned on to see modded achievements in-game.
 |**The Eclipse Never Sets**|Finish the Nafan Mission Tree.|Hard|NOT OPEN|
 |**Umenie Vojny**|Name a General "Dan Tzu" and lead your armies to victory.|Trivial|NOT OPEN|
 |**The Tide has Turned**|As either the pirate republic of Bafa or Tullisi, raid the coast of 5 Naravami nations.|Easy|NOT OPEN|
-|**Barbarians No More**|Starting as a Vamanyan Tribe, form Vamanya and own all Ordic Holy Sites.|Medium|NOT OPEN|
+|**Barbarians No More**|Starting as a Vamanyan Tribe, form Vamanya and own all Ordic Holy Sites.|Hard|NOT OPEN|
 |**One flame to rule them all**|Have your denomination and school of Lathvy be the only one in the world.|Medium|NOT OPEN|
 |**The Lathvy Empire**|As Pextoglazia, form the Lathvy Empire.|Medium|NOT OPEN|
 |**Free and Awakened**|Starting as a tribe in West Estal, form Miris and be technologically superior to every nation in Oppia.|Medium|NOT OPEN|
