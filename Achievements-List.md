@@ -36,3 +36,13 @@ Ironman must be turned on to see modded achievements in-game.
 |**Et tu, Karse?**|_Starting as Karsii, reform into a horde and raze Makykay._|Hard|2022-07-06, Ocros|
 |**Jexus Christo**|_As Jexus, own Charist as a core province and finish religious ideas._|Medium|2022-07-09, Uther Porcdragon|
 |**The Elwaiting Game**|_As Elwait, survive until year 400 while having 10 provinces or less, without changing your religion or culture._|Medium|2022-07-05, Bedzi|
+|1.4|
+|**Mimes of Moria**|Starting as Morla, form Moria.|Hard|NOT OPEN|
+|**§YLaglong§**|As Laglon, own the entire Gomic coastline.|Hard|NOT OPEN|
+|**The Eclipse Never Sets**|Finish the Nafan Mission Tree.|Hard|NOT OPEN|
+|**Umenie Vojny**|Name a General "Dan Tzu" and lead your armies to victory.|Trivial|NOT OPEN|
+|**The Tide has Turned**|As either the pirate republic of Bafa or Tullisi, raid the coast of 5 Naravami nations.|Easy|NOT OPEN|
+|**Barbarians No More**|Starting as a Vamanyan Tribe, form Vamanya and own all Ordic Holy Sites.|Medium|NOT OPEN|
+|**One flame to rule them all**|Have your denomination and school of Lathvy be the only one in the world.|Medium|NOT OPEN|
+|**The Lathvy Empire**|As Pextoglazia, form the Lathvy Empire.|Medium|NOT OPEN|
+|**Free and Awakened**|Starting as a tribe in West Estal, form Miris and be technologically superior to every nation in Oppia.|Medium|NOT OPEN|
