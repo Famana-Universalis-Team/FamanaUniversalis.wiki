@@ -38,7 +38,7 @@ Ironman must be turned on to see modded achievements in-game.
 |**The Elwaiting Game**|_As Elwait, survive until year 400 while having 10 provinces or less, without changing your religion or culture._|Medium|2022-07-05, Bedzi|
 |1.4|
 |**Mimes of Moria**|Starting as Morla, form Moria.|Hard|NOT OPEN|
-|**Laglong**|As Laglon, own the entire Gomic coastline.|Hard|NOT OPEN|
+|**Laglong**|As Laglon, own 100 coastal provinces.|Hard|NOT OPEN|
 |**The Eclipse Never Sets**|Finish the Nafan Mission Tree.|Hard|NOT OPEN|
 |**Umenie Vojny**|Name a General "Dan Tzu" and lead your armies to victory.|Trivial|NOT OPEN|
 |**The Tide has Turned**|As either the pirate republic of Bafa or Tullisi, raid the coast of 5 Naravami nations.|Easy|NOT OPEN|
