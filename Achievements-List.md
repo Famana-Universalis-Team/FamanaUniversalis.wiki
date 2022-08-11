@@ -46,3 +46,4 @@ Ironman must be turned on to see modded achievements in-game.
 |**One flame to rule them all**|Have your denomination and school of Lathvy be the only one in the world.|Medium|NOT OPEN|
 |**The Lathvy Empire**|As Pextoglazia, form the Lathvy Empire.|Medium|NOT OPEN|
 |**Free and Awakened**|Starting as a tribe in West Estal, form Miris and be technologically superior to every nation in Oppia.|Medium|NOT OPEN|
+|**Rekindling the Past**|As a Pawani nation, relight the Pyramids of Pextum.|Medium|NOT OPEN|
