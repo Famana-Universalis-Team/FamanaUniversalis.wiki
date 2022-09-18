@@ -50,3 +50,6 @@ Ironman must be turned on to see modded achievements in-game.
 |**Soy Malding**|As Soy, station a unit in Pechiadh.Medium|NOT OPEN|
 |**Dakka Dakka**|Raise 4 Berserker Companies.|Medium|NOT OPEN|
 |**Sangre por Sangre**|As a Maldik nation following the ancestral religion, own Pomlen.|Medium|NOT OPEN|
+|**The Hot Wind Blowing**|As Kurkar, unite Antiash; hold the Great Meeting and conquer Xon.|Hard|NOT OPEN|
+|**Povratak**|Finish the Kalargan Mission Tree.|Medium|NOT OPEN|
+|**Gadan Games**|Starting as Gadea, own 100 Gadan provinces.|Medium|NOT OPEN|
