@@ -56,7 +56,7 @@ Ironman must be turned on to see modded achievements in-game.
 |**Bnafa**|As Bafa, own and core the Stroktur region before the Eclipse.|Insane||
 |**Have Some Maners!**|Starting as Maner, get 10 diplomatic reputation.|Medium||
 |**Desmos**|Starting as Deshmoz, spawn Tonmo Numerals.|Very Hard||
-|**Boss-isi**|As Kurkar or Alu-Tokum, form the Antiash Domain.|Easy||
+|**Boss-isi**|As Alu-Tokum, own 100 Bosisi provinces.|Hard||
 |**Northern Pagans**|As Lukscham, harmonize Gotzli and Torviya.|Easy||
 |**There and Back Again**|As Stroktur, form Moxon.|Easy||
 |**Home, Sweet Home**|As Kalarga, convert the entire Moxon region to Kachik culture.|Medium||
