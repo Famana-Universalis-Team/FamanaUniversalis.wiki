@@ -37,19 +37,19 @@ Ironman must be turned on to see modded achievements in-game.
 |**Jexus Christo**|_As Jexus, own Charist as a core province and finish religious ideas._|Medium|2022-07-09, Uther Porcdragon|
 |**The Elwaiting Game**|_As Elwait, survive until year 400 while having 10 provinces or less, without changing your religion or culture._|Medium|2022-07-05, Bedzi|
 |1.4|
-|**Mimes of Moria**|Starting as Morla, form Moria.|Hard|NOT OPEN|
-|**Laglong**|As Laglon, own 100 coastal provinces.|Hard|NOT OPEN|
-|**The Eclipse Never Sets**|Finish the Nafan Mission Tree.|Hard|NOT OPEN|
-|**Umenie Vojny**|Name a General "Dan Tzu" and lead your armies to victory.|Trivial|NOT OPEN|
-|**The Tide has Turned**|As either the pirate republic of Bafa or Tullisi, raid the coast of 5 Naravami nations.|Easy|NOT OPEN|
-|**Barbarians No More**|Starting as a Vamanyan Tribe, form Vamanya and own all Ordic Holy Sites.|Hard|NOT OPEN|
-|**One flame to rule them all**|Have your denomination and school of Lathvy be the only one in the world.|Medium|NOT OPEN|
-|**The Lathvy Empire**|As Pextoglazia, form the Lathvy Empire.|Medium|NOT OPEN|
-|**Free and Awakened**|Starting as a tribe in West Estal, form Miris and be technologically superior to every nation in Oppia.|Medium|NOT OPEN|
-|**Rekindling the Past**|As a Pawani nation, relight the Pyramids of Pextum.|Medium|NOT OPEN|
-|**Soy Malding**|As Soy, station a unit in Pechiadh.|Medium|NOT OPEN|
-|**Dakka Dakka**|Raise 4 Berserker Companies.|Medium|NOT OPEN|
-|**Sangre por Sangre**|As a Maldik nation following the ancestral religion, own Pomlen.|Hard|NOT OPEN|
-|**The Hot Wind Blowing**|As Kurkar, unite Antiash; hold the Great Meeting and conquer Xon.|Hard|NOT OPEN|
-|**Povratak**|Finish the Kalargan Mission Tree.|Medium|NOT OPEN|
-|**Gadan Games**|Starting as Gadea, own 100 Gadan provinces.|Medium|NOT OPEN|
+|**Mimes of Moria**|Starting as Morla, form Moria.|Hard||
+|**Laglong**|As Laglon, own 100 coastal provinces.|Hard||
+|**The Eclipse Never Sets**|Finish the Nafan Mission Tree.|Hard||
+|**Umenie Vojny**|Name a General "Dan Tzu" and lead your armies to victory.|Trivial||
+|**The Tide has Turned**|As either the pirate republic of Bafa or Tullisi, raid the coast of 5 Naravami nations.|Easy||
+|**Barbarians No More**|Starting as a Vamanyan Tribe, form Vamanya and own all Ordic Holy Sites.|Hard||
+|**One flame to rule them all**|Have your denomination and school of Lathvy be the only one in the world.|Medium||
+|**The Lathvy Empire**|As Pextoglazia, form the Lathvy Empire.|Medium||
+|**Free and Awakened**|Starting as a tribe in West Estal, form Miris and be technologically superior to every nation in Oppia.|Medium||
+|**Rekindling the Past**|As a Pawani nation, relight the Pyramids of Pextum.|Medium||
+|**Soy Malding**|As Soy, station a unit in Pechiadh.|Medium||
+|**Dakka Dakka**|Raise 4 Berserker Companies.|Medium||
+|**Sangre por Sangre**|As a Maldik nation following the ancestral religion, own Pomlen.|Hard||
+|**The Hot Wind Blowing**|As Kurkar, unite Antiash; hold the Great Meeting and conquer Xon.|Hard||
+|**Povratak**|Finish the Kalargan Mission Tree.|Medium||
+|**Gadan Games**|Starting as Gadea, own 100 Gadan provinces.|Medium||
