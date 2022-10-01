@@ -37,29 +37,29 @@ Ironman must be turned on to see modded achievements in-game.
 |**Jexus Christo**|_As Jexus, own Charist as a core province and finish religious ideas._|Medium|2022-07-09, Uther Porcdragon|
 |**The Elwaiting Game**|_As Elwait, survive until year 400 while having 10 provinces or less, without changing your religion or culture._|Medium|2022-07-05, Bedzi|
 |1.4|
-|**Mimes of Moria**|Starting as Morla, form Moria.|Hard||
-|**Laglong**|As Laglon, own 100 coastal provinces.|Hard||
-|**The Eclipse Never Sets**|Finish the Nafan Mission Tree.|Hard||
-|**Umenie Vojny**|Name a General "Dan Tzu" and lead your armies to victory.|Trivial||
-|**The Tide has Turned**|As either the pirate republic of Bafa or Tullisi, raid the coast of 5 Naravami nations.|Easy||
-|**Barbarians No More**|Starting as a Vamanyan Tribe, form Vamanya and own all Ordic Holy Sites.|Hard||
-|**One flame to rule them all**|Have your denomination and school of Lathvy be the only one in the world.|Medium||
-|**The Lathvy Empire**|As Pextoglazia, form the Lathvy Empire.|Medium||
-|**Free and Awakened**|Starting as a tribe in West Estal, form Miris and be technologically superior to every nation in Oppia.|Medium||
-|**Rekindling the Past**|As a Pawani nation, relight the Pyramids of Pextum.|Medium||
-|**Soy Malding**|As Soy, station a unit in Pechiadh.|Medium||
-|**Dakka Dakka**|Raise 4 Berserker Companies.|Medium||
-|**Sangre por Sangre**|As a Maldik nation following the ancestral religion, own Pomlen.|Very Hard||
-|**The Hot Wind Blowing**|As Kurkar, unite Antiash; hold the Great Meeting and conquer Xon.|Hard||
-|**Povratak**|Finish the Kalargan Mission Tree.|Medium||
-|**Gadan Games**|Starting as Gadea, own 100 Gadan provinces.|Medium||
-|**Bnafa**|As Bafa, own and core the Stroktur region before the Eclipse.|Insane||
-|**Have Some Maners!**|Starting as Maner, get 10 diplomatic reputation.|Medium||
-|**Desmos**|Starting as Deshmoz, spawn Tonmo Numerals.|Insane||
-|**Boss-isi**|As Alu-Tokum, own 100 Bosisi provinces.|Hard||
-|**Northern Pagans**|As Lukscham, harmonize Gotzli and Torviya.|Easy||
-|**There and Back Again**|As Stroktur, form Moxon.|Easy||
-|**Home, Sweet Home**|As Kalarga, convert the entire Moxon region to Kachik culture.|Medium||
-|**Northern Coast Helvania**|Form Emastaly, become a republic and own at least 100 provinces in Estal.|Medium||
-|**Destroyer of Empires**|As Kolya, have 100% warscore against Nafa.|Hard||
-|**Gelzani Glory**|Starting as a Pextoglazian diocese, form the Gelzani Order.|Medium||
+|**Mimes of Moria**|_Starting as Morla, form Moria._|Hard||
+|**Laglong**|_As Laglon, own 100 coastal provinces._|Hard||
+|**The Eclipse Never Sets**|_Finish the Nafan Mission Tree._|Hard||
+|**Umenie Vojny**|_Name a General "Dan Tzu" and lead your armies to victory._|Trivial||
+|**The Tide has Turned**|_As either the pirate republic of Bafa or Tullisi, raid the coast of 5 Naravami nations._|Easy||
+|**Barbarians No More**|_Starting as a Vamanyan Tribe, form Vamanya and own all Ordic Holy Sites._|Hard||
+|**One flame to rule them all**|_Have your denomination and school of Lathvy be the only one in the world._|Medium||
+|**The Lathvy Empire**|_As Pextoglazia, form the Lathvy Empire._|Medium||
+|**Free and Awakened**|_Starting as a tribe in West Estal, form Miris and be technologically superior to every nation in Oppia._|Medium||
+|**Rekindling the Past**|_As a Pawani nation, relight the Pyramids of Pextum._|Medium||
+|**Soy Malding**|_As Soy, station a unit in Pechiadh._|Medium||
+|**Dakka Dakka**|_Raise 4 Berserker Companies._|Medium||
+|**Sangre por Sangre**|_As a Maldik nation following the ancestral religion, own Pomlen._|Very Hard||
+|**The Hot Wind Blowing**|_As Kurkar, unite Antiash; hold the Great Meeting and conquer Xon._|Hard||
+|**Povratak**|_Finish the Kalargan Mission Tree._|Medium||
+|**Gadan Games**|_Starting as Gadea, own 100 Gadan provinces._|Medium||
+|**Bnafa**|_As Bafa, own and core the Stroktur region before the Eclipse._|Insane||
+|**Have Some Maners!**|_Starting as Maner, get 10 diplomatic reputation._|Medium||
+|**Desmos**|_Starting as Deshmoz, spawn Tonmo Numerals._|Insane||
+|**Boss-isi**|_As Alu-Tokum, own 100 Bosisi provinces._|Hard||
+|**Northern Pagans**|_As Lukscham, harmonize Gotzli and Torviya._|Easy||
+|**There and Back Again**|_As Stroktur, form Moxon._|Easy||
+|**Home, Sweet Home**|_As Kalarga, convert the entire Moxon region to Kachik culture._|Medium||
+|**Northern Coast Helvania**|_Form Emastaly, become a republic and own at least 100 provinces in Estal._|Medium||
+|**Destroyer of Empires**|_As Kolya, have 100% warscore against Nafa._|Hard||
+|**Gelzani Glory**|_Starting as a Pextoglazian diocese, form the Gelzani Order._|Medium||
