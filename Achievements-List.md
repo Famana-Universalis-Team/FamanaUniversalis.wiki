@@ -55,4 +55,7 @@ Ironman must be turned on to see modded achievements in-game.
 |**Gadan Games**|Starting as Gadea, own 100 Gadan provinces.|Medium||
 |**Bnafa**|As Bafa, own and core the Stroktur region before the Eclipse.|Insane||
 |**Have Some Maners!**|Starting as Maner, get 10 diplomatic reputation.|Medium||
-|**Desmos**|Starting as Desmos, spawn Tonmo Numerals.|Very Hard||
+|**Desmos**|Starting as Deshmoz, spawn Tonmo Numerals.|Very Hard||
+|**Boss-isi**|As Kurkar or Alu-Tokum, form the Antiash Domain.|Easy||
+|**Boss-isi**|As Kurkar or Alu-Tokum, form the Antiash Domain.|Easy||
+|**Boss-isi**|As Kurkar or Alu-Tokum, form the Antiash Domain.|Easy||
