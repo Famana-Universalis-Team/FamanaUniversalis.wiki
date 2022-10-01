@@ -49,13 +49,13 @@ Ironman must be turned on to see modded achievements in-game.
 |**Rekindling the Past**|As a Pawani nation, relight the Pyramids of Pextum.|Medium||
 |**Soy Malding**|As Soy, station a unit in Pechiadh.|Medium||
 |**Dakka Dakka**|Raise 4 Berserker Companies.|Medium||
-|**Sangre por Sangre**|As a Maldik nation following the ancestral religion, own Pomlen.|Hard||
+|**Sangre por Sangre**|As a Maldik nation following the ancestral religion, own Pomlen.|Very Hard||
 |**The Hot Wind Blowing**|As Kurkar, unite Antiash; hold the Great Meeting and conquer Xon.|Hard||
 |**Povratak**|Finish the Kalargan Mission Tree.|Medium||
 |**Gadan Games**|Starting as Gadea, own 100 Gadan provinces.|Medium||
 |**Bnafa**|As Bafa, own and core the Stroktur region before the Eclipse.|Insane||
 |**Have Some Maners!**|Starting as Maner, get 10 diplomatic reputation.|Medium||
-|**Desmos**|Starting as Deshmoz, spawn Tonmo Numerals.|Very Hard||
+|**Desmos**|Starting as Deshmoz, spawn Tonmo Numerals.|Insane||
 |**Boss-isi**|As Alu-Tokum, own 100 Bosisi provinces.|Hard||
 |**Northern Pagans**|As Lukscham, harmonize Gotzli and Torviya.|Easy||
 |**There and Back Again**|As Stroktur, form Moxon.|Easy||
