@@ -62,3 +62,4 @@ Ironman must be turned on to see modded achievements in-game.
 |**Home, Sweet Home**|As Kalarga, convert the entire Moxon region to Kachik culture.|Medium||
 |**Northern Coast Helvania**|Form Emastaly, become a republic and own at least 100 provinces in Estal.|Medium||
 |**Destroyer of Empires**|As Kolya, have 100% warscore against Nafa.|Hard||
+|**Gelzani Glory**|Starting as a Pextoglazian diocese, form the Gelzani Order.|Medium||
