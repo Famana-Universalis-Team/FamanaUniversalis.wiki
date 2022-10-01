@@ -60,5 +60,5 @@ Ironman must be turned on to see modded achievements in-game.
 |**Northern Pagans**|As Lukscham, harmonize Gotzli and Torviya.|Easy||
 |**There and Back Again**|As Stroktur, form Moxon.|Easy||
 |**Home, Sweet Home**|As Kalarga, convert the entire Moxon region to Kachik culture.|Medium||
-|**There and Back Again**|As Stroktur, form Moxon.|Easy||
-|**There and Back Again**|As Stroktur, form Moxon.|Easy||
+|**Northern Coast Helvania**|Form Emastaly, become a republic and own at least 100 provinces in Estal.|Medium||
+|**Destroyer of Empires**|As Kolya, have 100% warscore against Nafa.|Hard||
