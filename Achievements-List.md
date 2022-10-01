@@ -59,4 +59,6 @@ Ironman must be turned on to see modded achievements in-game.
 |**Boss-isi**|As Kurkar or Alu-Tokum, form the Antiash Domain.|Easy||
 |**Northern Pagans**|As Lukscham, harmonize Gotzli and Torviya.|Easy||
 |**There and Back Again**|As Stroktur, form Moxon.|Easy||
+|**Home, Sweet Home**|As Kalarga, convert the entire Moxon region to Kachik culture.|Medium||
+|**There and Back Again**|As Stroktur, form Moxon.|Easy||
 |**There and Back Again**|As Stroktur, form Moxon.|Easy||
