@@ -40,7 +40,7 @@ Ironman must be turned on to see modded achievements in-game.
 |**Mimes of Moria**|_Starting as Morla, form Moria._|Hard||
 |**Laglong**|_As Laglon, own 100 coastal provinces._|Hard||
 |**The Eclipse Never Sets**|_Finish the Nafan Mission Tree._|Hard||
-|**Umenie Vojny**|_Name a General "Dan Tzu" and lead your armies to victory._|Trivial||
+|**Umenie Vojny**|_Name a General "Dan Tzu" and lead your armies to victory._|Trivial|filip, 2022-10-03|
 |**The Tide has Turned**|_As either the pirate republic of Bafa or Tullisi, raid the coast of 5 Naravami nations._|Easy||
 |**Barbarians No More**|_Starting as a Vamanyan Tribe, form Vamanya and own all Ordic Holy Sites._|Hard||
 |**One flame to rule them all**|_Have your denomination and school of Lathvy be the only one in the world._|Medium||
